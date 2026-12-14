@@ -4,6 +4,8 @@
 
 [Move the robot](https://tryu-ai.github.io/which-shift/) · [Try two start times](https://tryu-ai.github.io/which-shift/#day-2017-02-01-16) · [Audit your own CSV](https://tryu-ai.github.io/which-shift/#check) · [中文](README.zh.md)
 
+**From speed to staffing.** [Which of 34 sorting sites met both goals?](https://tryu-ai.github.io/which-shift/sites/) Pick five sites, compare the same five next period and [check three anonymous columns](https://tryu-ai.github.io/which-shift/sites/#check). [Original source and replication](sites/README.md).
+
 [![An eight-hour robot run in the middle leaves four paid shifts. Move it to the start of the day and only three are needed.](preview.png)](https://tryu-ai.github.io/which-shift/)
 
 A packing line needs two positions filled continuously from 06:00 to 22:00. A robot takes one for eight hours.

@@ -1,0 +1,2031 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Eo6ykAhTSZmagPucULEuyLTc8S4UOpGOLUIT9Ak8wwI='; style-src 'unsafe-inline'; img-src data:; object-src 'none'; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<title>Eight sites met the speed target. How many also hit the labor target? · Which Shift?</title><meta name="description" content="Pick a real sorting facility. Check the next period, then audit the two rates on your own shift sheet, offline.">
+<link rel="canonical" href="https://tryu-ai.github.io/which-shift/sites/"><link rel="alternate" hreflang="en" href="https://tryu-ai.github.io/which-shift/sites/"><link rel="alternate" hreflang="zh" href="https://tryu-ai.github.io/which-shift/sites/zh/">
+<meta property="og:title" content="Eight sites met the speed target. How many also hit the labor target?"><meta property="og:description" content="Pick a real sorting facility. Check the next period, then audit the two rates on your own shift sheet, offline."><meta property="og:image" content="https://tryu-ai.github.io/which-shift/sites/cover.png"><meta property="og:url" content="https://tryu-ai.github.io/which-shift/sites/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 54'%3E%3Crect width='54' height='54' rx='14' fill='%2326193f'/%3E%3Cpath d='M10 12H44L31 29V39L23 44V29Z' fill='%23ffda63'/%3E%3C/svg%3E">
+<style>* {
+  box-sizing: border-box;
+}
+:root {
+  --ink: #261937;
+  --a: #542d98;
+  --paper: #fffcf4;
+  --mint: #aaf0d7;
+  --sun: #ffda63;
+  --green: #046456;
+  --tint: #eee9fa;
+  --edge: #dcd3e6;
+  --sub: #655874;
+  --plum: #302144;
+  font-family:
+    Inter, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+  font-variant-numeric: tabular-nums;
+  scroll-padding-top: 1rem;
+}
+body,
+p,
+h1,
+h2,
+h3,
+ol {
+  margin: 0;
+}
+body {
+  padding: 0 4vw;
+}
+a {
+  color: var(--a);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+.wrap {
+  width: 100%;
+  max-width: 1170px;
+  margin-inline: auto;
+}
+:focus-visible {
+  outline: 3px solid #116bd7;
+  outline-offset: 3px;
+}
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -100px;
+  padding: 8px;
+  background: white;
+}
+.skip:focus {
+  top: 5px;
+  z-index: 5;
+}
+header,
+.row,
+.pills,
+nav,
+.credit,
+.brand,
+.ticket,
+.pairName,
+.rangeRow,
+.checkline,
+.rates,
+.selectors,
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header,
+.between,
+.ticket,
+.pairName,
+.rangeRow {
+  justify-content: space-between;
+}
+header {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--edge);
+}
+nav {
+  gap: 26px;
+  font-weight: 620;
+  font-size: 0.92rem;
+}
+nav a,
+.brand {
+  color: var(--ink);
+  text-decoration: none;
+}
+nav a:hover,
+.brand:hover {
+  color: var(--a);
+  text-decoration: underline;
+}
+#lang {
+  padding: 3px 14px;
+  border-radius: 22px;
+  border: 1px solid var(--edge);
+}
+.brand {
+  font-weight: 900;
+  letter-spacing: -0.045em;
+  font-size: 1.2rem;
+}
+.brand i {
+  width: 33px;
+  height: 33px;
+  background: var(--ink);
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+}
+.brand i::after {
+  content: "";
+  width: 23px;
+  height: 21px;
+  background: var(--sun);
+  clip-path: polygon(0 0, 100% 0, 64% 56%, 64% 83%, 36% 100%, 36% 56%);
+}
+#quiz {
+  padding-block: 60px 28px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 4%;
+  align-items: center;
+}
+.lede {
+  display: grid;
+  gap: 23px;
+  align-content: center;
+}
+h1,
+h2 {
+  font-weight: 820;
+  line-height: 1.14;
+  letter-spacing: -0.047em;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(2.15rem, 4.2vw, 3.55rem);
+}
+:lang(zh) h1 {
+  line-height: 1.27;
+  letter-spacing: -0.055em;
+  font-size: clamp(2rem, 3.9vw, 3.4rem);
+}
+h1 i {
+  font-style: normal;
+  color: var(--a);
+}
+h2 {
+  font-size: clamp(1.8rem, 3.6vw, 3rem);
+}
+:lang(zh) h2 {
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+}
+.intro {
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+  max-width: 810px;
+}
+.lede .intro {
+  max-width: 29em;
+}
+.mark {
+  color: var(--a);
+  font-weight: 750;
+  letter-spacing: 0.05em;
+  font-size: 0.86rem;
+  text-transform: uppercase;
+}
+#choices {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 550px;
+}
+button,
+select,
+textarea,
+input {
+  font: inherit;
+  border: 1px solid #978ba8;
+  background: #fff;
+  color: inherit;
+  max-width: 100%;
+  border-radius: 10px;
+  min-width: 0;
+}
+button {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 7px 14px;
+  font-weight: 650;
+  line-height: 1.22;
+}
+button:hover:not(:disabled) {
+  border-color: var(--a);
+  box-shadow: 0 0 0 1px var(--a);
+}
+button[aria-pressed="true"],
+#download:not(:disabled) {
+  background: var(--a);
+  color: white;
+  border-color: var(--a);
+}
+button:disabled {
+  opacity: 0.64;
+  cursor: default;
+}
+#choices button {
+  font-size: 1.8rem;
+  line-height: 1.3;
+  min-height: 68px;
+  border: 2px solid var(--ink);
+  box-shadow: 0 4px 0 var(--ink);
+}
+#choices button small {
+  font-size: 0.9rem;
+  font-weight: 550;
+}
+#choices button:hover,
+#choices button[aria-pressed="true"] {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--ink);
+  background: var(--sun);
+  color: var(--ink);
+}
+#result {
+  min-height: 2.9em;
+  line-height: 1.6;
+  font-size: 0.94rem;
+}
+.hint {
+  font-size: 0.88rem;
+  color: var(--sub);
+  line-height: 1.58;
+}
+#deck {
+  padding: 23px;
+  background: var(--plum);
+  border-radius: 23px;
+  color: white;
+  box-shadow: 0 8px 0 #ddd1ec;
+}
+.ticket {
+  font-size: 0.81rem;
+  letter-spacing: 0.025em;
+}
+.ticket b {
+  font-weight: 750;
+  color: var(--sun);
+}
+.ticket.end {
+  border-top: 1px dashed #b6a5cd;
+  padding-top: 15px;
+  gap: 6px;
+}
+.ticket.end span {
+  flex: 1 1 140px;
+}
+#stamp {
+  border: 2px solid;
+  border-radius: 7px;
+  transform: rotate(-4deg);
+  font-size: 1.25rem;
+  padding: 0 12px;
+}
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  padding-block: 21px;
+}
+.sticker {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 46px;
+  grid-template-rows: auto auto;
+  gap: 0 5px;
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 9px 10px 10px 15px;
+  align-items: center;
+  isolation: isolate;
+}
+.sticker:before {
+  content: "";
+  border-left: 4px dotted #5b4676;
+  position: absolute;
+  inset: 0 auto 0 -2px;
+}
+.sticker b {
+  font-size: 0.81rem;
+  font-weight: 640;
+  line-height: 1.24;
+  color: var(--sub);
+  grid-column: 1;
+}
+.sticker span {
+  font-size: 1.42rem;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+  grid-column: 1;
+}
+.sticker em {
+  grid-area: 1 / 2 / 3 / 3;
+  align-self: stretch;
+  background: var(--sun);
+  display: grid;
+  place-items: center;
+  font-style: normal;
+  font-weight: 850;
+  font-size: 1.13rem;
+  border-radius: 5px;
+}
+.sticker i {
+  position: absolute;
+  right: 65px;
+  width: 20%;
+  bottom: 13px;
+  background: repeating-linear-gradient(
+    to right,
+    #49385a 0 1px,
+    transparent 1px 3px,
+    #49385a 3px 6px,
+    transparent 6px 7px,
+    #49385a 7px 9px,
+    transparent 9px 12px
+  );
+  height: 19px;
+}
+.revealed .sticker em {
+  background: var(--mint);
+  font-size: 0.99rem;
+}
+.credit {
+  border-bottom: 1px solid var(--edge);
+  padding: 0 0 29px;
+  gap: 12px 26px;
+  font-weight: 600;
+  font-size: 0.91rem;
+}
+.band,
+footer {
+  padding-block: 52px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 19px;
+  border-bottom: 1px solid var(--edge);
+}
+.band .mark {
+  margin-bottom: -7px;
+}
+.band .intro {
+  margin-bottom: 8px;
+}
+.mapGrid,
+.compareGrid,
+.entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1.78fr) minmax(330px, 1fr);
+  gap: 26px;
+  align-items: start;
+}
+.controls,
+.compareGrid > div,
+.entry,
+.summary {
+  padding: 21px;
+  border-radius: 16px;
+  border: 1px solid var(--edge);
+  background: white;
+}
+#graph {
+  margin: 0 auto;
+}
+#graph svg {
+  width: 100%;
+  display: block;
+  overflow: visible;
+  color: var(--ink);
+}
+#graph text {
+  font:
+    600 14px Inter,
+    "Helvetica Neue",
+    Arial,
+    "PingFang SC",
+    sans-serif;
+}
+#graph circle[data-site] {
+  cursor: pointer;
+}
+.summary {
+  margin-top: 15px;
+  background: var(--plum);
+  color: white;
+  font-size: 1.05rem;
+  font-weight: 660;
+}
+.caveat {
+  padding: 18px 21px;
+  border-left: 4px solid var(--a);
+  background: var(--tint);
+  line-height: 1.7;
+  border-radius: 2px 12px 12px 2px;
+}
+.caveat b {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+label {
+  font-weight: 700;
+  display: block;
+}
+select,
+input:not([type="checkbox"]),
+textarea {
+  width: 100%;
+  padding: 9px 10px;
+  margin-block: 6px 12px;
+}
+select {
+  font-size: 0.94rem;
+  text-overflow: ellipsis;
+}
+#focus {
+  border-bottom: 1px solid var(--edge);
+  padding: 4px 0 12px;
+  margin-bottom: 13px;
+}
+.resultTag {
+  padding: 4px 14px;
+  border-radius: 25px;
+  font-size: 0.89rem;
+}
+.z0 {
+  background: #efecf3;
+}
+.z1 {
+  background: #fff0ba;
+}
+.z2 {
+  background: #e1d8ff;
+}
+.z3 {
+  background: #acedd7;
+}
+.rates {
+  margin: 12px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.rates > div {
+  display: grid;
+  font-size: 0.96rem;
+}
+.rates .hint,
+.rates small {
+  color: var(--sub);
+}
+.rates strong {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+.selectors {
+  margin-bottom: 14px;
+  align-items: start;
+  gap: 14px;
+}
+.selectors > div {
+  flex: 1 1 250px;
+  font-size: 0.95rem;
+}
+.pills {
+  gap: 5px;
+}
+.selectors .pills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 4px;
+}
+.selectors button {
+  font-size: 0.91rem;
+  padding-inline: 3px;
+  min-height: 38px;
+}
+details {
+  padding: 14px 17px;
+  background: #fff;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  min-width: 0;
+}
+summary {
+  cursor: pointer;
+  color: var(--a);
+  font-weight: 670;
+}
+details p {
+  margin-top: 11px;
+}
+.scroll {
+  max-width: 100%;
+  overflow: auto;
+  max-height: 450px;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.91rem;
+  margin-top: 13px;
+}
+tr:nth-child(even) {
+  background: #f3f0f8;
+}
+td,
+th {
+  padding: 0.49rem 0.65rem;
+  white-space: nowrap;
+  text-align: right;
+  font-weight: 500;
+}
+tr > th:first-child {
+  text-align: left;
+}
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--plum);
+  color: #fff;
+  font-weight: 650;
+}
+.rangeRow {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 18px;
+}
+output {
+  display: inline-block;
+  text-align: center;
+  background: var(--sun);
+  padding: 3px 9px;
+  border-radius: 6px;
+  min-width: 2.8em;
+}
+input[type="range"] {
+  accent-color: var(--a);
+  cursor: pointer;
+  min-height: 38px;
+  padding: 0;
+  margin: 0;
+}
+.checkline {
+  font-weight: 500;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  flex: 1 1 215px;
+  font-size: 0.97rem;
+}
+input[type="checkbox"] {
+  accent-color: var(--a);
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+#compare {
+  font-weight: 600;
+}
+.compareGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+.compareGrid > div {
+  overflow: hidden;
+  padding: 0;
+}
+.bigScore {
+  display: grid;
+  gap: 1px;
+  padding: 20px 23px;
+  background: var(--tint);
+}
+#productive .bigScore {
+  background: var(--mint);
+}
+.bigScore strong {
+  font-size: 2.35rem;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+.bigScore span {
+  font-size: 0.94rem;
+}
+ol {
+  padding: 8px 22px 23px;
+  list-style: none;
+}
+li {
+  margin-top: 14px;
+}
+.pairName {
+  font-size: 0.94rem;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  line-height: 1.3;
+  align-items: flex-end;
+}
+.pairName span {
+  overflow-wrap: anywhere;
+}
+.bar {
+  height: 9px;
+  position: relative;
+  margin-top: 6px;
+  background: #eeedf4;
+}
+.bar div {
+  height: 100%;
+  background: var(--a);
+}
+#productive .bar div {
+  background: var(--green);
+}
+.bar i {
+  position: absolute;
+  top: -3px;
+  height: 15px;
+  border-left: 2px dashed var(--ink);
+  filter: drop-shadow(1px 0 white);
+}
+#deltaLine {
+  font-size: 1.15rem;
+  font-weight: 740;
+}
+.entry {
+  grid-template-columns: minmax(0, 1.28fr) minmax(255px, 1fr);
+  gap: 35px;
+}
+textarea {
+  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  resize: vertical;
+  display: block;
+  font-size: 0.98rem;
+}
+input[type="file"] {
+  padding: 7px;
+  border-style: dashed;
+  font-size: 0.89rem;
+}
+code {
+  overflow-wrap: anywhere;
+  font-size: 0.94em;
+}
+#verified {
+  border-radius: 12px;
+  padding: 19px;
+  background: var(--tint);
+  display: grid;
+  gap: 5px;
+}
+#verified strong {
+  font-size: 1.19rem;
+}
+.warning {
+  font-weight: 650;
+  color: #952120;
+}
+#breakdown tr:first-child {
+  background: var(--mint);
+}
+#breakdown:empty,
+#paper {
+  display: none;
+}
+footer {
+  padding-bottom: 68px;
+  max-width: 905px;
+}
+footer h2 {
+  font-size: 1.68rem;
+}
+.foot {
+  gap: 12px 22px;
+}
+@media (max-width: 1110px) {
+  .sticker i {
+    display: none;
+  }
+  #deck {
+    padding: 18px;
+  }
+  .mapGrid {
+    gap: 13px;
+  }
+  .intro {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 934px) {
+  #quiz {
+    gap: 3%;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    padding-top: 36px;
+  }
+  :root {
+    font-size: 16px;
+  }
+  .sticker {
+    padding: 8px 6px 8px 10px;
+    grid-template-columns: 1fr 35px;
+  }
+  .sticker em {
+    font-size: 1rem;
+  }
+  .sticker span {
+    font-size: 1.24rem;
+  }
+  .ticket {
+    font-size: 0.76rem;
+  }
+  #choices {
+    gap: 7px;
+  }
+  #choices button {
+    font-size: 1.4rem;
+    padding: 6px;
+    min-height: 52px;
+  }
+  .controls {
+    padding: 16px;
+  }
+  .mapGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .controls {
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) minmax(220px, 1fr);
+    gap: 8px 32px;
+  }
+  .controls .selectors,
+  .controls > .hint {
+    grid-column: 2;
+  }
+  .controls .selectors {
+    grid-row: 1/4;
+    gap: 8px;
+    align-content: start;
+  }
+  .controls > .hint {
+    grid-row: 4/5;
+  }
+  #focus {
+    margin: 0;
+    border: none;
+    grid-row: 3/5;
+    padding: 0;
+  }
+  .controls label,
+  .controls select {
+    grid-column: 1;
+  }
+  #graph {
+    max-width: 680px;
+  }
+}
+@media (max-width: 758px) {
+  #quiz {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  h1,
+  :lang(zh) h1 {
+    font-size: clamp(1.95rem, 6.6vw, 2.88rem);
+  }
+  .lede {
+    gap: 16px;
+  }
+  .intro,
+  .lede .intro {
+    max-width: 100%;
+  }
+  #choices {
+    max-width: none;
+  }
+  #result {
+    min-height: 1.6em;
+  }
+  .sticker {
+    padding: 10px 10px 10px 15px;
+    grid-template-columns: 1fr 46px;
+  }
+  .sticker span {
+    font-size: 1.44rem;
+  }
+  .sticker em {
+    font-size: 1.15rem;
+  }
+  nav {
+    gap: 13px;
+    font-size: 0.88rem;
+  }
+  .brand {
+    font-size: 1.06rem;
+  }
+  header {
+    padding-block: 15px;
+  }
+  .entry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .compareGrid {
+    gap: 9px;
+  }
+  .bigScore {
+    padding: 14px;
+  }
+  .bigScore b {
+    font-size: 0.95rem;
+  }
+  .bigScore span {
+    font-size: 0.81rem;
+  }
+  ol {
+    padding: 5px 14px 22px;
+  }
+  .band {
+    padding-block: 36px;
+    gap: 16px;
+  }
+  .band .intro {
+    margin: 0;
+  }
+  .rangeRow {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 8px 15px;
+  }
+  .rangeRow .pills {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 680px) {
+  #graph text {
+    font-size: 12px;
+  }
+  .controls {
+    display: block;
+  }
+  #focus {
+    border-bottom: 1px solid var(--edge);
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+  }
+  nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+  #quiz {
+    padding-block: 25px 22px;
+  }
+  .credit {
+    font-size: 0.82rem;
+    gap: 7px 16px;
+    padding-bottom: 20px;
+  }
+  .selectors {
+    gap: 9px;
+  }
+  .bigScore {
+    display: grid;
+    align-content: start;
+    min-height: 145px;
+    padding: 13px 11px;
+  }
+  :lang(zh) .bigScore {
+    min-height: 112px;
+  }
+  .bigScore strong {
+    font-size: 1.79rem;
+  }
+  .bigScore b {
+    min-height: 2.65em;
+    line-height: 1.25;
+  }
+  :lang(zh) .bigScore b {
+    min-height: 1.32em;
+  }
+  .pairName {
+    font-size: 0.81rem;
+    display: grid;
+    gap: 2px;
+  }
+  .pairName span {
+    min-height: 2.6em;
+  }
+  .pairName strong {
+    font-size: 1rem;
+  }
+  ol {
+    padding: 4px 11px 16px;
+  }
+  .summary,
+  .caveat,
+  .entry {
+    padding: 15px;
+  }
+  .mark {
+    font-size: 0.76rem;
+  }
+}
+@media (max-width: 470px) {
+  #deck {
+    padding: 14px;
+  }
+  .tiles {
+    gap: 8px;
+    padding-block: 14px;
+  }
+  .sticker {
+    grid-template-columns: minmax(0, 1fr) 36px;
+    padding: 8px 6px 8px 11px;
+  }
+  .sticker b {
+    overflow-wrap: anywhere;
+    font-size: 0.73rem;
+  }
+  .sticker span {
+    font-size: 1.19rem;
+  }
+  #choices button small {
+    font-size: 0.8rem;
+  }
+  #choices button {
+    font-size: 1.28rem;
+    padding: 3px;
+  }
+  nav {
+    gap: 8px;
+    font-size: 0.85rem;
+  }
+  #lang {
+    padding: 2px 10px;
+  }
+  .ticket {
+    font-size: 0.74rem;
+    gap: 5px;
+  }
+  button {
+    font-size: 0.94rem;
+    padding-inline: 11px;
+  }
+}
+@media (max-width: 380px) {
+  .sticker {
+    grid-template-columns: minmax(0, 1fr) 31px;
+    padding: 7px 5px 7px 9px;
+  }
+  .sticker b {
+    font-size: 0.69rem;
+  }
+  .revealed .sticker em {
+    font-size: 0.81rem;
+  }
+  #choices button small {
+    display: block;
+    line-height: 1.15;
+  }
+  .bigScore b {
+    font-size: 0.85rem;
+  }
+  #graph text {
+    font-size: 11px;
+  }
+  .controls {
+    padding: 12px;
+  }
+  .pairName span {
+    min-height: 3.9em;
+  }
+}
+@page {
+  size: A4;
+  margin: 16mm;
+}
+@media print {
+  :root {
+    background: white;
+    color: #151126;
+  }
+  body {
+    padding: 0;
+  }
+  body > *:not(#paper) {
+    display: none !important;
+  }
+  #paper:not(:empty) {
+    display: block;
+    font-size: 10pt;
+    line-height: 1.45;
+  }
+  #paper h1,
+  #paper h2 {
+    font-size: 19pt;
+    letter-spacing: -0.01em;
+    margin-bottom: 14pt;
+  }
+  #paper h2 {
+    font-size: 14pt;
+    margin-bottom: 8pt;
+  }
+  #paper p {
+    margin: 7pt 0;
+  }
+  #paper small {
+    font-size: 9pt;
+  }
+  #paper table {
+    font-size: 8pt;
+    max-width: 100%;
+    margin: 6pt 0 12pt;
+  }
+  #paper thead th {
+    background: white;
+    position: static;
+    color: inherit;
+    font-weight: 700;
+  }
+  #paper th,
+  #paper td {
+    padding: 5pt 2pt;
+    border-bottom: 0.6pt solid #bbb;
+  }
+}
+.share {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+:lang(en) #question {
+  font-size: clamp(1.7rem, 3.94vw, 3.4rem);
+}
+@media (max-width: 758px) {
+  :lang(en) #question {
+    font-size: clamp(1.69rem, 7.8vw, 2.9rem);
+  }
+}
+</style></head><body>
+<a class="skip" href="#quiz">Skip to question</a>
+<header class="wrap"><a href="../index.html" class="brand"><i></i>WHICH SHIFT?</a>
+<nav><a href="#map">Sites</a><a href="#visit">Shortlist</a><a href="#check">Check CSV</a>
+<a id="lang" href="zh/index.html" lang="zh-Hans">中文</a></nav></header>
+<main class="wrap">
+<section id="quiz" aria-labelledby="question">
+<div class="lede"><p class="mark">Field notes 01　 /　34 US sorting sites</p>
+<h1 id="question">Eight passed on speed.<br><i>Who met both goals?</i></h1>
+<p class="intro">Same parcels, two clocks. The targets were 4,500 per machine hour and 385 per staff hour. Of the eight sites that met the first target in fiscal 2019, how many met both?</p>
+<div id="choices" role="group" aria-labelledby="question"><button type="button" data-guess="0" aria-pressed="false">0<small> sites</small></button><button type="button" data-guess="1" aria-pressed="false">1<small> site</small></button><button type="button" data-guess="3" aria-pressed="false">3<small> sites</small></button><button type="button" data-guess="8" aria-pressed="false">8<small> sites</small></button></div>
+<div class="hint" id="result" role="status">Choose to open the records. No sign-in.</div>
+</div>
+<div id="deck"><div class="ticket"><b>SPSS &nbsp; / &nbsp; FY 2019</b><span>pieces per machine hour</span></div>
+<div class="tiles"><div class="sticker"><b>Royal Palm</b><span>4,838</span><i aria-hidden="true"></i><em>?</em></div><div class="sticker"><b>North Peninsula</b><span>4,803</span><i aria-hidden="true"></i><em>?</em></div><div class="sticker"><b>San Jose</b><span>4,801</span><i aria-hidden="true"></i><em>?</em></div><div class="sticker"><b>Seminole</b><span>4,710</span><i aria-hidden="true"></i><em>?</em></div><div class="sticker"><b>Stamford</b><span>4,629</span><i aria-hidden="true"></i><em>?</em></div><div class="sticker"><b>Akron</b><span>4,616</span><i aria-hidden="true"></i><em>?</em></div><div class="sticker"><b>Industry</b><span>4,606</span><i aria-hidden="true"></i><em>?</em></div><div class="sticker"><b>North Houston</b><span>4,590</span><i aria-hidden="true"></i><em>?</em></div></div>
+<div class="ticket end"><span>Labor target ≥ 385</span><b id="stamp">? / 8</b></div></div>
+</section>
+<div class="credit"><a href="https://www.uspsoig.gov/sites/default/files/reports/2023-01/20-052-R20.pdf#page=15">See the original audit ↗</a><a href="#check">Check my shifts ↓</a><a href="#notes">Scope & sources</a></div>
+
+<section class="band" id="map" aria-labelledby="mhead">
+<p class="mark">02　 /　 Which site cleared both?</p>
+<h2 id="mhead">One dot per facility</h2>
+<p class="intro">Pick a dot or a name. Right of the vertical line means fast enough. Above the horizontal line means enough pieces per staff hour. The corner counts include points on the lines.</p>
+<div class="row between"><div class="pills"><button type="button" data-period="0" aria-pressed="true">FY 2019</button><button type="button" data-period="1" aria-pressed="false">FY 2020 · H1</button></div>
+<button id="resetCut">Original targets</button></div>
+<div class="mapGrid">
+<div><div id="graph"></div><p id="summ" class="summary" aria-live="polite"></p>
+<a id="shareSite" class="share" href="#map">Link to this public site and thresholds ↗</a></div>
+<div class="controls">
+  <label for="facility">Inspect a site</label>
+  <select id="facility"></select><div id="focus" aria-live="polite"></div>
+  <div class="selectors">
+  <div><b id="mt"></b><div class="pills"><button type="button" data-machine="95" aria-pressed="false">−5%</button><button type="button" data-machine="100" aria-pressed="true">Base</button><button type="button" data-machine="105" aria-pressed="false">+5%</button></div></div>
+  <div><b id="lt"></b><div class="pills"><button type="button" data-labor="95" aria-pressed="false">−5%</button><button type="button" data-labor="100" aria-pressed="true">Base</button><button type="button" data-labor="105" aria-pressed="false">+5%</button></div></div>
+  </div>
+  <p class="hint">Only the targets change. The report lists rounded whole rates. Close calls need raw counts.</p>
+</div></div>
+<div class="caveat"><b>Does speed hurt labor productivity?</b>
+<p>The table cannot tell us that. With 8 speed passes and 3 labor passes in 34 sites, even placing the 3 labels uniformly at random would leave no overlap in 43.45% of placements. In FY 2019 the rank correlation was mildly positive (+0.14).</p></div>
+<details><summary id="allLabel">Inspect both tables</summary><div class="scroll" id="records" tabindex="0" role="region" aria-label="Facility records"></div></details>
+</section>
+<section class="band" id="visit">
+<p class="mark">03　 /　 Shortlist before the next period</p>
+<h2>Which facilities would you visit?</h2>
+<p class="intro">Take the leaders on each 2019 list and look up the same sites in fiscal 2020 Q1–Q2. Change the goal. Which list would you bring to your team?</p>
+<div class="rangeRow"><label for="size">Visit <output id="kk" for="size">5</output></label>
+<input id="size" type="range" min="1" max="34" value="5" step="1">
+<div class="pills"><button type="button" data-goal="labor" aria-pressed="true">Labor</button><button type="button" data-goal="machine" aria-pressed="false">Speed</button></div></div>
+<div class="row between"><label class="checkline"><input type="checkbox" id="omit">Leave Las Vegas out and refill both lists</label><button id="resetList">Reset</button></div>
+<div id="compare" role="status"></div><div class="compareGrid"><div id="fast"></div><div id="productive"></div></div>
+<div class="row between"><div id="deltaLine"></div><a class="share" id="shareVisit" href="#visit">Link to these lists ↗</a></div>
+<p class="hint">Equal weight per site. Bar lengths show the next period and use the same scale on both sides. The dashed line is the original target. Ties are alphabetical. A facility can appear on both lists. New sites are excluded.</p>
+<details><summary>Test all list sizes</summary>
+<p>The two lists use all matching sites unless Las Vegas is excluded. Shortlists share sites and dates. Changing the length does not create new independent trials.</p><div id="curves" tabindex="0" role="region" aria-label="All list sizes" class="scroll"></div></details>
+<p class="caveat">The same metric tends to carry over. Across the 34 matched sites, first-period speed ranked next-period speed reasonably well (Spearman 0.80), but hardly ranked next-period labor productivity (0.08). The earlier labor measure did better there (0.75). These are two historical periods, with no controls for parcel mix or clock errors.</p>
+</section>
+
+<section id="check" class="band">
+<p class="mark">04　 /　 Your numbers · local only</p>
+<h2>The total passes. Did a single shift?</h2>
+<p class="intro">Start with two invented shifts. The pooled figures meet both goals, but each shift misses one. Add 19 minutes of unrecorded labor and check again.</p>
+<div class="row tools"><button id="load">Two shifts</button><button id="add">Example + 19 min</button><button id="wipe">Clear</button><button id="blank">Get template</button></div>
+<div class="entry"><div>
+<label for="csv">Paste CSV or open a local file</label>
+<textarea id="csv" rows="6" spellcheck="false" autocorrect="off" autocomplete="off" translate="no" placeholder="pieces,machine_min,labor_min"></textarea>
+<input id="file" type="file" accept="text/csv,.csv" aria-label="Read local CSV"></div>
+<div><label for="gm">Pieces per machine hour</label><input id="gm" autocomplete="off" inputmode="numeric" value="4500">
+<label for="gl">Pieces per staff hour</label><input id="gl" autocomplete="off" inputmode="numeric" value="385">
+<p id="origin" class="hint"></p></div></div>
+<p class="hint">One non-overlapping window per row. Use its piece count once. Sum minutes across machines and separately across people. Include shared support once, on a documented basis. Use comparable time and counting rules.</p>
+<details><summary>Input and privacy</summary>
+<p>UTF-8 CSV with header <code>pieces,machine_min,labor_min</code>. Use 1–5,000 data rows, at most 256,000 bytes. Integers up to 9,999,999. Zero pieces allowed. Both times must be positive. Targets 1–99,999. No quotes, extra spaces, leading zeros or blank lines.</p>
+<p>No page uploads, analytics or local storage. For sensitive data, use a downloaded copy offline and enter anonymous totals only. Browsers and extensions may retain fields. Clear before sharing a screen. Exports contain your figures.</p></details>
+<div id="verified" role="status"></div>
+<div class="row tools"><button id="download" disabled>Download all rows</button><button id="print" disabled>Print one-page check</button></div>
+<div id="breakdown" tabindex="0" role="region" aria-label="Reviewed shifts" class="scroll"></div>
+<p class="hint">Rates are rounded for display only. Minute margins hold pieces fixed. A negative value means the recorded time already exceeds the limit. The extra piece count keeps both times fixed. Check which standard the contract requires. Never shorten the time record to meet a goal.</p>
+</section>
+<footer id="notes"><h2>What the audit does and does not show</h2>
+<p>The US Postal Service Office of Inspector General published the Small Package Sorting System report on July 29, 2020. Appendix B gives facility rates. The national text counts machines. One facility can run several machines. The figures here describe facilities in those historical windows only.</p>
+<p>The audit observed employees using other operation codes at two locations. Missing labor time can raise a reported rate. The appendix cannot tell us the true adjustment by site, payroll, net cash savings, quality or the effect of buying a different machine.</p>
+<div class="row foot"><a href="https://www.uspsoig.gov/sites/default/files/reports/2023-01/20-052-R20.pdf#page=15">Tables 1–2 ↗</a><a href="https://www.uspsoig.gov/sites/default/files/reports/2023-01/20-052-R20.pdf#page=10">Clocking errors ↗</a><a href="https://github.com/tryu-ai/which-shift/tree/main/sites">Reproduce on GitHub</a><a href="https://raw.githubusercontent.com/tryu-ai/which-shift/main/sites/data/facilities.csv">70 rows</a>
+<a href="../index.html">Can you drop a shift?</a><a href="#quiz">Back to top ↑</a></div>
+<p class="hint">Independent reanalysis by tryu-ai. No endorsement by the agency. Original code under Apache 2.0. The two-shift example is fictional.</p></footer>
+</main>
+<article id="paper"></article>
+<script>'use strict';
+const Z=false, TABLES=[[{"site":"Akron, OH P&DC","machine":4616,"labor":187,"page":15},{"site":"Atlanta, GA P&DC","machine":3885,"labor":260,"page":15},{"site":"Baltimore, MD P&DC","machine":3662,"labor":294,"page":15},{"site":"Charleston, SC P&DC","machine":4022,"labor":222,"page":15},{"site":"Cincinnati, OH NDC","machine":3689,"labor":298,"page":15},{"site":"Columbus, OH P&DC","machine":3903,"labor":259,"page":15},{"site":"Dallas, TX P&DC","machine":3686,"labor":347,"page":15},{"site":"Denver, CO P&DC","machine":4149,"labor":174,"page":15},{"site":"Eugene, OR P&DC","machine":4401,"labor":265,"page":15},{"site":"Indianapolis, IN Annex","machine":3553,"labor":253,"page":15},{"site":"Industry, CA P&DC","machine":4606,"labor":280,"page":15},{"site":"Lancaster, PA P&DC","machine":4395,"labor":264,"page":15},{"site":"Las Vegas, NV Annex","machine":4307,"labor":634,"page":15},{"site":"Los Angeles, CA ISC","machine":3628,"labor":391,"page":15},{"site":"Los Angeles, CA P&DC","machine":3994,"labor":198,"page":15},{"site":"Merrifield, VA P&DC","machine":3911,"labor":219,"page":16},{"site":"Mid-Carolina, NC P&DC","machine":3925,"labor":289,"page":16},{"site":"North Houston, TX P&DC","machine":4590,"labor":294,"page":16},{"site":"North Peninsula, CA DDC","machine":4803,"labor":338,"page":16},{"site":"North Texas P&DC","machine":4111,"labor":355,"page":16},{"site":"Oakland, CA P&DC","machine":4359,"labor":299,"page":16},{"site":"Queens, NY P&DC","machine":4044,"labor":180,"page":16},{"site":"Raleigh, NC P&DC","machine":3905,"labor":230,"page":16},{"site":"Richmond, VA P&DC","machine":3623,"labor":275,"page":16},{"site":"Rochester, NY P&DC","machine":4218,"labor":213,"page":16},{"site":"Royal Palm, FL P&DC","machine":4838,"labor":264,"page":16},{"site":"Sacramento, CA P&DC","machine":4046,"labor":374,"page":16},{"site":"Saint Paul, MN P&DC","machine":4373,"labor":452,"page":16},{"site":"San Bernardino, CA P&DC","machine":3643,"labor":300,"page":16},{"site":"San Jose, CA P&DC","machine":4801,"labor":377,"page":16},{"site":"Santa Clarita, CA P&DC","machine":4430,"labor":308,"page":16},{"site":"Seminole, FL P&DC","machine":4710,"labor":350,"page":16},{"site":"Stamford, CT P&DC","machine":4629,"labor":320,"page":16},{"site":"West Valley, AZ P&DC","machine":4395,"labor":243,"page":16}],[{"site":"Akron, OH P&DC","machine":4937,"labor":157,"page":17},{"site":"Atlanta, GA P&DC","machine":4289,"labor":285,"page":17},{"site":"Baltimore, MD P&DC","machine":3639,"labor":308,"page":17},{"site":"Buffalo, NY P&DC","machine":4449,"labor":214,"page":17},{"site":"Charleston, SC P&DC","machine":3963,"labor":263,"page":17},{"site":"Cincinnati, OH NDC","machine":3078,"labor":273,"page":17},{"site":"Columbus, OH P&DC","machine":3925,"labor":268,"page":17},{"site":"Dallas, TX P&DC","machine":3788,"labor":324,"page":17},{"site":"Denver, CO P&DC","machine":4273,"labor":210,"page":17},{"site":"Eugene, OR P&DC","machine":4198,"labor":283,"page":17},{"site":"Indianapolis, IN Annex","machine":3560,"labor":341,"page":17},{"site":"Industry, CA P&DC","machine":4816,"labor":282,"page":17},{"site":"Lancaster, PA P&DC","machine":4204,"labor":304,"page":17},{"site":"Las Vegas, NV Annex","machine":4650,"labor":552,"page":17},{"site":"Los Angeles, CA ISC","machine":3396,"labor":252,"page":17},{"site":"Los Angeles, CA P&DC","machine":4186,"labor":214,"page":17},{"site":"Merrifield, VA P&DC","machine":4084,"labor":252,"page":18},{"site":"Mid Florida P&DC","machine":5534,"labor":327,"page":18},{"site":"Mid-Carolina, NC P&DC","machine":3989,"labor":254,"page":18},{"site":"North Houston, TX P&DC","machine":4318,"labor":255,"page":18},{"site":"North Peninsula, CA DDC","machine":4628,"labor":362,"page":18},{"site":"North Texas P&DC","machine":4325,"labor":437,"page":18},{"site":"Oakland, CA P&DC","machine":4402,"labor":364,"page":18},{"site":"Queens, NY P&DC","machine":3869,"labor":204,"page":18},{"site":"Raleigh, NC P&DC","machine":3753,"labor":224,"page":18},{"site":"Richmond, VA P&DC","machine":4108,"labor":262,"page":18},{"site":"Rochester, NY P&DC","machine":4222,"labor":223,"page":18},{"site":"Royal Palm, FL P&DC","machine":4172,"labor":238,"page":18},{"site":"Sacramento, CA P&DC","machine":4202,"labor":363,"page":18},{"site":"Saint Paul, MN P&DC","machine":4335,"labor":365,"page":18},{"site":"San Bernardino, CA P&DC","machine":3739,"labor":283,"page":18},{"site":"San Jose, CA P&DC","machine":4874,"labor":356,"page":18},{"site":"Santa Clarita, CA P&DC","machine":5022,"labor":217,"page":18},{"site":"Seminole, FL P&DC","machine":4651,"labor":377,"page":18},{"site":"Stamford, CT P&DC","machine":4725,"labor":316,"page":18},{"site":"West Valley, AZ P&DC","machine":4101,"labor":231,"page":19}]];
+// Exact gate tests. The ratio is formatted after comparison.
+const FACILITIES = (() => {
+  const columns = ["machine", "labor"];
+  const cut = [4500, 385];
+  function score(rows, goals = cut) {
+    const counts = [0, 0, 0, 0];
+    const labeled = rows.map((r) => {
+      const status =
+        (r.machine >= goals[0] ? 1 : 0) + (r.labor >= goals[1] ? 2 : 0);
+      counts[status]++;
+      return { ...r, status };
+    });
+    return { labeled, counts };
+  }
+  function choose(n, k) {
+    if (k > n) return 0;
+    let f = 1;
+    for (let i = 1; i <= Math.min(k, n - k); i++) f = (f * (n - i + 1)) / i;
+    return f;
+  }
+  function zeroChance(n, m, l) {
+    return choose(n - m, l) / choose(n, l);
+  }
+  function rank(rows, key) {
+    // Ties are alphabetical by the harmonized site key.
+    return [...rows].sort(
+      (a, b) =>
+        b[key] - a[key] || (a.site < b.site ? -1 : a.site > b.site ? 1 : 0),
+    );
+  }
+  function group(rows, key) {
+    const ordered = rank(rows, key),
+      n = rows.length;
+    const j = Math.floor(n / 2);
+    return {
+      mean: rows.reduce((sum, r) => sum + r[key], 0) / n,
+      pass: rows.filter((r) => r[key] >= cut[columns.indexOf(key)]).length,
+      median: (ordered[j][key] + ordered[Math.floor((n - 1) / 2)][key]) / 2,
+    };
+  }
+  function visit(first, later, k, skip = "") {
+    const common = first.filter((r) => r.site !== skip);
+    const next = new Map(later.map((r) => [r.site, r]));
+    if (!Number.isInteger(k) || k < 1 || k > common.length)
+      throw new Error("k");
+    function plan(field) {
+      const initial = rank(common, field).slice(0, k);
+      const rows = initial.map((r) => next.get(r.site));
+      return {
+        initial,
+        rows,
+        machine: group(rows, "machine"),
+        labor: group(rows, "labor"),
+      };
+    }
+    const m = plan("machine"),
+      l = plan("labor");
+    return {
+      machine: m,
+      labor: l,
+      overlap: m.rows.filter((r) => l.rows.includes(r)).length,
+      base: common.map((r) => next.get(r.site)),
+    };
+  }
+  const header = "pieces,machine_min,labor_min";
+  const sample = header + "\n4800,60,780\n4300,60,620\n";
+  const trimBom = (s) => s.replace(/^\ufeff/, "");
+  function read(s) {
+    if (s.length > 256000 || new TextEncoder().encode(s).length > 256000)
+      throw new RangeError("size");
+    const lines = trimBom(s)
+      .replace(/\r\n/g, "\n")
+      .replace(/\n$/, "")
+      .split("\n");
+    if (lines.shift() !== header) throw new RangeError("header");
+    if (lines.length < 1 || lines.length > 5000) throw new RangeError("length");
+    return lines.map((line, i) => {
+      const cells = line.split(",");
+      if (
+        cells.length !== 3 ||
+        !cells.every((s) => /^(?:0|[1-9]\d{0,6})$/.test(s)) ||
+        cells[1] === "0" ||
+        cells[2] === "0"
+      )
+        throw new RangeError(String(i + 2));
+      return cells.map(Number);
+    });
+  }
+  function audit(s, gm, gl) {
+    if (![gm, gl].every((x) => /^[1-9]\d{0,4}$/.test(x)))
+      throw new RangeError("targets");
+    const goals = [Number(gm), Number(gl)];
+    // 5,000 x 9,999,999 x 99,999 is below 2**53.
+    // Compare integer products, never the rounded display. For the boundary,
+    // compute exact integer floor using BigInt division.
+    function detail([pieces, mc, lc], id) {
+      const numerator = 60 * pieces;
+      const status =
+        Number(numerator >= goals[0] * mc) +
+        2 * Number(numerator >= goals[1] * lc);
+      const room = (g) => Number(BigInt(numerator) / BigInt(g));
+      const need = Math.max(goals[0] * mc, goals[1] * lc);
+      return {
+        id,
+        pieces,
+        mc,
+        lc,
+        machine: numerator / mc,
+        labor: numerator / lc,
+        machineLeft: room(goals[0]) - mc,
+        laborLeft: room(goals[1]) - lc,
+        need: Math.max(0, Math.ceil(need / 60) - pieces),
+        status,
+      };
+    }
+    const raw = read(s);
+    const rows = raw.map((pair, i) => detail(pair, i + 1)),
+      counts = [0, 0, 0, 0];
+    rows.forEach((r) => counts[r.status]++);
+    const sums = raw.reduce((a, r) => a.map((v, i) => v + r[i]), [0, 0, 0]);
+    const total = detail(sums, 0);
+    return { rows, total, counts, goals };
+  }
+  function csv(a) {
+    const value = (r) =>
+      [
+        r.id,
+        r.pieces,
+        r.mc,
+        r.lc,
+        ...a.goals,
+        r.machineLeft,
+        r.laborLeft,
+        r.need,
+        r.status % 2,
+        +Boolean(r.status & 2),
+        +Boolean(r.status === 3),
+      ].join(",");
+    return (
+      "row_0_is_pool,pieces,machine_min,labor_min,machine_target,labor_target,machine_whole_min_margin,labor_whole_min_margin,extra_pieces_for_both,pass_machine,pass_labor,pass_both\n" +
+      [a.total, ...a.rows].map(value).join("\n") +
+      "\n"
+    );
+  }
+  return {
+    score,
+    cut,
+    zeroChance,
+    visit,
+    group,
+    rank,
+    header,
+    sample,
+    audit,
+    csv,
+  };
+})();
+if (typeof module !== "undefined" && module.exports)
+  module.exports = FACILITIES;
+
+(() => {
+  const A = FACILITIES;
+  const $ = (id) => document.getElementById(id),
+    t = (en, cn) => (Z ? cn : en);
+  const f = (n, p = 2) =>
+    n.toLocaleString("en-US", { maximumFractionDigits: p });
+  const s = (n) => (n > 0 ? "+" : "") + f(n);
+  const set = (k, v) => ($(k).textContent = v);
+  const el = (tag, v, css) => {
+    const a = document.createElement(tag);
+    if (v !== undefined) a.textContent = v;
+    if (css) a.className = css;
+    return a;
+  };
+  const html = (k, ...nodes) => $(k).replaceChildren(...nodes);
+  const source =
+    "https://www.uspsoig.gov/sites/default/files/reports/2023-01/20-052-R20.pdf";
+  const tag = [
+    t("Neither", "均未过"),
+    t("Speed only", "仅机速"),
+    t("Labor only", "仅工效"),
+    t("Both", "两项过"),
+  ];
+  const m = t("Machine", "机速"),
+    l = t("Labor", "工效");
+  const state = {
+    period: 0,
+    machine: 100,
+    labor: 100,
+    site: "Las Vegas, NV Annex",
+    goal: "labor",
+  };
+  const sv = (tag, attrs = {}, value) => {
+    const a = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const k in attrs) a.setAttribute(k, String(attrs[k]));
+    if (value !== undefined) a.textContent = value;
+    return a;
+  };
+  function drawTable(id, headers, lines, label) {
+    const table = el("table"),
+      head = table.createTHead().insertRow(),
+      body = table.createTBody();
+    table.setAttribute("aria-label", label);
+    headers.forEach((h) => {
+      let th = el("th", h);
+      th.scope = "col";
+      head.append(th);
+    });
+    for (const values of lines) {
+      const row = body.insertRow();
+      values.forEach((v, i) => {
+        let cell = el(i ? "td" : "th");
+        if (!i) cell.scope = "row";
+        if (v instanceof Node) cell.append(v);
+        else cell.textContent = v;
+        row.append(cell);
+      });
+    }
+    html(id, table);
+  }
+  function bind(group, apply) {
+    const nodes = [...document.querySelectorAll("[data-" + group + "]")];
+    for (const x of nodes)
+      x.onclick = () => {
+        const value = x.dataset[group];
+        state[group] = group === "goal" ? value : Number(value);
+        apply();
+      };
+  }
+  function sync(group) {
+    for (const x of document.querySelectorAll("[data-" + group + "]"))
+      x.setAttribute(
+        "aria-pressed",
+        String(x.dataset[group] === String(state[group])),
+      );
+  }
+  const initial = A.rank(
+    TABLES[0].filter((r) => r.machine >= 4500),
+    "machine",
+  );
+
+  document.querySelectorAll("[data-guess]").forEach((btn) => {
+    btn.onclick = () => {
+      const picked = Number(btn.dataset.guess);
+      const both = A.score(TABLES[0]).counts[3];
+      const good = picked === both;
+      for (const b of document.querySelectorAll("[data-guess]"))
+        b.setAttribute("aria-pressed", String(btn === b));
+      $("deck").classList.add("revealed");
+      for (const [i, a] of Array.from(
+        document.querySelectorAll(".sticker"),
+      ).entries()) {
+        a.querySelector("em").textContent = initial[i].labor;
+      }
+      set("stamp", both + " / " + initial.length);
+      $("deck").querySelector(".end span").textContent = t(
+        "Green tags show pieces per staff hour. Target 385",
+        "绿色数字为每人工小时件数，目标 385",
+      );
+      const jump = el("a", t("See all 34 sites ↓", "看全体 34 站 ↓"));
+      jump.href = "#map";
+      html(
+        "result",
+        el(
+          "strong",
+          (good
+            ? t("You got it. ", "猜对了。")
+            : t("Look again. ", "再看一眼。")) +
+            t(
+              "None. The 3 labor passes were elsewhere. ",
+              "零个。工效过线的三个站都在别处。",
+            ),
+        ),
+        jump,
+      );
+    };
+  });
+  function proof(page) {
+    const a = el("a", "PDF " + page + " ↗");
+    a.href = source + "#page=" + page;
+    a.rel = "noopener noreferrer";
+    a.target = "_blank";
+    return a;
+  }
+  function tapSite(r) {
+    state.site = r.site;
+    const idx = TABLES[state.period].findIndex((z) => z.site === r.site);
+    $("shareSite").href =
+      "#site-" + [state.period, idx, state.machine, state.labor].join("-");
+    $("facility").value = r.site;
+    const stamp = el("b", tag[r.status], "resultTag z" + r.status);
+    const box = el("div", undefined, "row between");
+    box.append(stamp, proof(r.page));
+    const data = el("div", undefined, "rates");
+    for (const [name, num, cut] of [
+      [m, r.machine, state.machine * 45],
+      [l, r.labor, (state.labor * 385) / 100],
+    ]) {
+      const a = el("div");
+      a.append(
+        el("span", name),
+        el("strong", f(num)),
+        el("small", t("vs goal ", "比目标 ") + s(num - cut)),
+      );
+      data.append(a);
+    }
+    const other = TABLES[1 - state.period].find((a) => a.site === r.site);
+    const rev = el(
+      "p",
+      other
+        ? (state.period ? t("FY19", "上期") : t("FY20 H1", "下期")) +
+            "　" +
+            m +
+            " " +
+            f(other.machine) +
+            " · " +
+            l +
+            " " +
+            f(other.labor)
+        : t("New site in this table.", "本期新增场地。"),
+      "hint",
+    );
+    html("focus", box, data, rev);
+    const dot = [...$("graph").querySelectorAll("[data-site]")].find(
+      (o) => o.dataset.site === r.site,
+    );
+    if (dot) {
+      $("marker")?.remove();
+      const ring = sv("circle", {
+        cx: dot.getAttribute("cx"),
+        cy: dot.getAttribute("cy"),
+        r: 11,
+        id: "marker",
+        fill: "none",
+        stroke: "#25173c",
+        "stroke-width": 2.5,
+        "pointer-events": "none",
+      });
+      dot.parentElement.append(ring);
+    }
+  }
+  function plot() {
+    ["period", "machine", "labor"].forEach(sync);
+    const data = TABLES[state.period],
+      goals = [state.machine * 45, (state.labor * 385) / 100];
+    set("mt", t("Speed ≥ ", "机速 ≥ ") + f(goals[0]));
+    set("lt", t("Labor ≥ ", "工效 ≥ ") + f(goals[1]));
+    const { labeled, counts: c } = A.score(data, goals);
+    const n = data.length;
+    const val = state.period
+      ? t("FY20 H1", "2020 财年前两季")
+      : t("FY19", "2019 财年");
+    set(
+      "summ",
+      val +
+        t(
+          " · " +
+            n +
+            " sites. " +
+            (c[1] + c[3]) +
+            " hit speed, " +
+            (c[2] + c[3]) +
+            " hit labor. " +
+            c[3] +
+            " hit both.",
+          " · 共 " +
+            n +
+            " 站。机速过线 " +
+            (c[1] + c[3]) +
+            " 站，工效过线 " +
+            (c[2] + c[3]) +
+            " 站，同时达标 " +
+            c[3] +
+            " 站。",
+        ),
+    );
+    const tight = window.matchMedia("(max-width:680px)").matches;
+    const width = tight ? 378 : 644,
+      height = tight ? 330 : 444;
+    const left = tight ? 51 : 57,
+      right = width - 16,
+      top = 36,
+      bottom = height - 54;
+    const x = (v) => left + ((right - left) * (v - 2900)) / 2800;
+    const y = (v) => bottom - ((bottom - top) * (v - 80)) / 640;
+    const xx = x(goals[0]),
+      yy = y(goals[1]);
+    const svg = sv("svg", {
+      viewBox: `0 0 ${width} ${height}`,
+      role: "img",
+      "aria-label":
+        $("summ").textContent +
+        " " +
+        t(
+          "The select box and table give exact values.",
+          "站名选择框和完整表列出具体数值。",
+        ),
+    });
+    const text = (a, b, v, anchor = "middle", attrs = {}) =>
+      svg.append(
+        sv("text", { x: a, y: b, "text-anchor": anchor, ...attrs }, v),
+      );
+    const line = (a, b, c, d, attrs = {}) =>
+      svg.append(
+        sv("line", { x1: a, y1: b, x2: c, y2: d, stroke: "#c8c0d0", ...attrs }),
+      );
+    const fills = ["#efecf3", "#fff0ba", "#e1d8ff", "#acedd7"];
+    const inks = ["#665a77", "#844900", "#6643b4", "#00584b"];
+    for (const [i, a, b, w, h] of [
+      [0, left, yy, xx - left, bottom - yy],
+      [1, xx, yy, right - xx, bottom - yy],
+      [2, left, top, xx - left, yy - top],
+      [3, xx, top, right - xx, yy - top],
+    ]) {
+      svg.append(
+        sv("rect", { x: a, y: b, width: w, height: h, fill: fills[i] }),
+      );
+    }
+    for (const v of [200, 300, 400, 500, 600]) {
+      line(left, y(v), right, y(v), { "stroke-dasharray": "2 5" });
+      if (Math.abs(v - goals[1]) > 50) text(left - 7, y(v) + 4, v, "end");
+    }
+    for (const v of [3000, 3500, 4000, 4500, 5000, 5500]) {
+      line(x(v), top, x(v), bottom, { "stroke-dasharray": "2 5" });
+      if (Math.abs(v - goals[0]) > (tight ? 450 : 290))
+        text(x(v), bottom + 19, f(v));
+    }
+    line(xx, top, xx, bottom, { stroke: "#4c3965", "stroke-width": 1.4 });
+    line(left, yy, right, yy, { stroke: "#4c3965", "stroke-width": 1.4 });
+    text(xx, bottom + 19, f(goals[0]), "middle", { "font-weight": 850 });
+    text(left - 3, yy + 4, f(goals[1]), "end", { "font-weight": 850 });
+    text(left, 18, t("↑ Pieces per staff hour", "↑ 每人工小时件数"), "start");
+    text(
+      right,
+      height - 7,
+      t("Pieces per machine hour →", "每机器小时件数 →"),
+      "end",
+    );
+    for (const [i, a, b, anchor] of [
+      [0, left + 7, bottom - 7, "start"],
+      [1, right - 7, bottom - 7, "end"],
+      [2, left + 7, top + 18, "start"],
+      [3, right - 7, top + 18, "end"],
+    ]) {
+      text(a, b, tag[i] + " · " + c[i], anchor, {
+        fill: inks[i],
+        "font-weight": "bold",
+      });
+    }
+    for (const r of labeled) {
+      const dot = sv("circle", {
+        cx: x(r.machine),
+        cy: y(r.labor),
+        r: tight ? 4.5 : 6,
+        fill: inks[r.status],
+        stroke: "#fffdf7",
+        "stroke-width": 1.2,
+        "data-site": r.site,
+      });
+      const hint = r.site + " · " + f(r.machine) + " / " + f(r.labor);
+      dot.append(sv("title", {}, hint));
+      svg.append(dot);
+    }
+    svg.onclick = (e) => {
+      const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(
+        svg.getScreenCTM().inverse(),
+      );
+      const d = (r) => Math.hypot(x(r.machine) - p.x, y(r.labor) - p.y);
+      const r = labeled.slice().sort((a, b) => d(a) - d(b))[0];
+      if (d(r) < 24) tapSite(r);
+    };
+    html("graph", svg);
+    html("facility", ...labeled.map((r) => new Option(r.site, r.site)));
+    $("facility").onchange = (e) =>
+      tapSite(labeled.find((r) => r.site === e.target.value));
+    tapSite(labeled.find((r) => r.site === state.site) || labeled[0]);
+    set(
+      "allLabel",
+      t("All " + n + " sites · " + val, val + " · 查看 " + n + " 站明细"),
+    );
+    drawTable(
+      "records",
+      [t("Site", "场地"), m, l, t("Pass", "达标项"), t("Source", "原表")],
+      labeled.map((r) => [
+        r.site,
+        f(r.machine),
+        f(r.labor),
+        tag[r.status],
+        proof(r.page),
+      ]),
+      val,
+    );
+  }
+  for (const key of ["period", "machine", "labor"]) bind(key, plot);
+  $("resetCut").onclick = () => {
+    state.machine = 100;
+    state.labor = 100;
+    plot();
+  };
+  window.matchMedia("(max-width:680px)").addEventListener("change", plot);
+  plot();
+
+  function compare() {
+    const skip = $("omit").checked ? "Las Vegas, NV Annex" : "";
+    const goal = state.goal;
+    const control = $("size");
+    control.max = String(TABLES[0].length - Number(Boolean(skip)));
+    const k = Number(control.value);
+    set("kk", k);
+    sync("goal");
+    const v = A.visit(...TABLES, k, skip);
+    $("shareVisit").href = "#visit-" + [k, goal, skip ? 1 : 0].join("-");
+    const staff = goal === "labor";
+    const scale = staff ? 650 : 5700,
+      min = A.cut[Number(staff)];
+    const unit = staff
+      ? t("pieces / staff h", "件 / 人工小时")
+      : t("pieces / machine h", "件 / 机器小时");
+    const b = A.group(v.base, goal);
+    set(
+      "compare",
+      t(
+        `Next-period average · ${unit}. Matched sites ${f(b.mean, 1)}. ${v.overlap} in both lists.`,
+        `下期均值 · ${unit}。可选 ${b.n || v.base.length} 站平均 ${f(b.mean, 1)}，两份名单重叠 ${v.overlap} 站。`,
+      ),
+    );
+    for (const [id, key, title] of [
+      ["fast", "machine", t("Picked for speed", "按上期机速选")],
+      [
+        "productive",
+        "labor",
+        t("Picked for labor productivity", "按上期工效选"),
+      ],
+    ]) {
+      const vals = v[key],
+        stats = vals[goal],
+        score = el("div", undefined, "bigScore");
+      score.append(
+        el("b", title),
+        el("strong", f(stats.mean, 1)),
+        el(
+          "span",
+          t(
+            `median ${f(stats.median)} · ${stats.pass}/${k} hit ${f(min)}`,
+            `中位数 ${f(stats.median)} · ${stats.pass}/${k} 达 ${f(min)}`,
+          ),
+        ),
+      );
+      const list = el("ol");
+      for (let i = 0; i < k; i++) {
+        const a = vals.rows[i],
+          part = el("li");
+        const head = el("div", undefined, "pairName");
+        head.append(el("span", a.site), el("strong", f(a[goal])));
+        const bar = el("div", undefined, "bar");
+        bar.append(el("i"), el("div"));
+        bar.children[0].style.left = (100 * min) / scale + "%";
+        bar.children[1].style.width = (100 * a[goal]) / scale + "%";
+        part.append(head, bar);
+        list.append(part);
+      }
+      html(id, score, list);
+    }
+    const gap = v.labor[goal].mean - v.machine[goal].mean;
+    const pick =
+      gap > 0 ? t("The labor list", "工效榜") : t("The speed list", "机速榜");
+    set(
+      "deltaLine",
+      Math.abs(gap) < 1e-8
+        ? t("The two averages are equal.", "两份名单的下期均值相同。")
+        : t(
+            `${pick} averaged ${f(Math.abs(gap))} more ${unit}.`,
+            `${pick}的下期均值高出 ${f(Math.abs(gap))} ${unit}。`,
+          ),
+    );
+    const lines = v.base.map((_, i) => {
+      const q = A.visit(...TABLES, i + 1, skip);
+      return [i + 1, f(q.machine[goal].mean), f(q.labor[goal].mean), q.overlap];
+    });
+    drawTable(
+      "curves",
+      [
+        t("Size", "名额"),
+        t("By speed", "机速榜"),
+        t("By labor", "工效榜"),
+        t("Shared", "重叠站数"),
+      ],
+      lines,
+      t("Next period · ", "下期均值 · ") + unit,
+    );
+  }
+  $("size").oninput = compare;
+  $("omit").onchange = compare;
+  $("resetList").onclick = () => {
+    $("size").value = "5";
+    $("omit").checked = false;
+    state.goal = "labor";
+    compare();
+  };
+  bind("goal", compare);
+  compare();
+  function download(name, content) {
+    const link = el("a");
+    link.href = URL.createObjectURL(
+      new Blob([content], { type: "text/csv;charset=utf-8" }),
+    );
+    link.download = name;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(link.href), 12000);
+  }
+  let saved = null,
+    ticket = 0,
+    kind = "";
+  function problem(id) {
+    if (id === "size")
+      return t("File exceeds 256,000 bytes.", "文件超过 256,000 字节。");
+    if (id === "length")
+      return t("Use 1 to 5,000 rows.", "需要 1 到 5,000 行数字。");
+    if (id === "header")
+      return t("First row must be ", "第一行必须是 ") + A.header;
+    if (id === "targets")
+      return t(
+        "Targets must be integers from 1 to 99,999.",
+        "目标须为 1 至 99,999 的整数。",
+      );
+    if (/^\d+$/.test(id))
+      return t(
+        "Check line " +
+          id +
+          ". Use three integers. Both times must be positive.",
+        "请检查第 " + id + " 行。共三个整数，两列分钟都要大于零。",
+      );
+    return t("Could not read a UTF-8 CSV.", "未能读取 UTF-8 CSV。");
+  }
+  function fail(reason) {
+    saved = null;
+    ["download", "print"].forEach((id) => ($(id).disabled = true));
+    html("verified", el("p", reason, "warning"));
+    html("breakdown");
+    html("paper");
+  }
+  function summary(r) {
+    return t(
+      `Pooled · ${tag[r.status]}. Speed ${f(r.machine)}, labor productivity ${f(r.labor)}.`,
+      `合计 · ${tag[r.status]}。机速 ${f(r.machine)}，工效 ${f(r.labor)}。`,
+    );
+  }
+  function margin(r) {
+    return r.laborLeft >= 0
+      ? t(
+          `At this volume the labor target fails with ${f(r.laborLeft + 1)} more whole minutes.`,
+          `件数不变，再补记 ${f(r.laborLeft + 1)} 个整分钟，工效就不过线。`,
+        )
+      : t(
+          `Labor time exceeds its limit by ${f(-r.laborLeft)} min, rounded up.`,
+          `人工分钟已超出上限，向上取整为 ${f(-r.laborLeft)} 分钟。`,
+        );
+  }
+  function status(d) {
+    return t(
+      `${d.counts[3]} of ${d.rows.length} rows meet both. Speed only ${d.counts[1]}, labor only ${d.counts[2]}, neither ${d.counts[0]}.`,
+      `逐行看，${d.rows.length} 行中两项都过 ${d.counts[3]} 行，仅机速过 ${d.counts[1]} 行，仅工效过 ${d.counts[2]} 行，均未过 ${d.counts[0]} 行。`,
+    );
+  }
+  function columns(d, id, n, wide) {
+    const hd = [
+      t("Row", "行"),
+      m,
+      l,
+      t("Pass", "结果"),
+      t("Machine min left", "机器分钟余量"),
+      t("Staff min left", "人工分钟余量"),
+      t("Pieces short", "缺件"),
+    ];
+    const rows = [d.total, ...d.rows.slice(0, n)].map((r) => [
+      r.id || t("All", "合计"),
+      f(r.machine),
+      f(r.labor),
+      tag[r.status],
+      s(r.machineLeft),
+      s(r.laborLeft),
+      f(r.need),
+    ]);
+    if (!wide) {
+      hd.splice(4, 1);
+      for (const a of rows) a.splice(4, 1);
+    }
+    drawTable(id, hd, rows, t("Shift check", "按班复核"));
+  }
+  function paper(d) {
+    const r = d.total,
+      [x, y] = d.goals;
+    const subtitle = t("Review only · ", "复核用途 · ") + kind;
+    const body = el("div");
+    body.id = "shortlist";
+    const defn = t(
+      `Targets ${f(x)} per machine h and ${f(y)} per staff h. ${f(r.pieces)} pieces · ${f(r.mc)} machine-min · ${f(r.lc)} staff-min.`,
+      `目标为每机器小时 ${f(x)} 件，每人工小时 ${f(y)} 件。共 ${f(r.pieces)} 件，机器 ${f(r.mc)} 分钟，人工 ${f(r.lc)} 分钟。`,
+    );
+    html(
+      "paper",
+      el("p", "WHICH SHIFT?　/　" + subtitle),
+      el("h1", t("Two clocks, one shift sheet", "机速与工效复核单")),
+      el("p", defn),
+      el("h2", summary(r)),
+      el("p", status(d)),
+      el("p", margin(r)),
+      el(
+        "small",
+        t("Pooled and first ", "合计与前 ") +
+          Math.min(10, d.rows.length) +
+          t(
+            " rows. Rates shown to at most two decimals. Gates use exact counts.",
+            " 行。展示最多两位小数，判定用原数。",
+          ),
+      ),
+      body,
+      el(
+        "p",
+        t(
+          "Rate = pieces × 60 / minutes. Labor margin = floor(pieces × 60 / labor goal) − staff minutes. Extra pieces assume fixed times.",
+          "小时指标为件数乘 60 再除对应分钟。人工分钟余量为件数乘 60 除以工效目标向下取整，再减去实际人工分钟。缺件按时间固定计算。",
+        ),
+      ),
+      el(
+        "p",
+        t(
+          "Confirm the acceptance unit, counting point, shared staffing, rework, and clock codes. No cash savings or payroll can be inferred.",
+          "请复核按班还是合计、计件点、共用人力、返工和工时归属。无法直接推算节薪。",
+        ),
+      ),
+      el("small", "tryu-ai.github.io/which-shift/sites/" + t("", "zh/")),
+    );
+    columns(d, "shortlist", 10, false);
+  }
+  function refresh() {
+    ++ticket;
+    const raw = $("csv").value;
+    set("origin", kind);
+    if (!raw) {
+      fail(t("Paste totals or try the example.", "请先填数字，或载入样例。"));
+      return;
+    }
+    let d;
+    try {
+      d = A.audit(raw, $("gm").value, $("gl").value);
+    } catch (e) {
+      fail(problem(e.message));
+      return;
+    }
+    saved = d;
+    ["download", "print"].forEach((id) => ($(id).disabled = false));
+    html(
+      "verified",
+      el("strong", summary(d.total)),
+      el("p", status(d)),
+      el("p", margin(d.total)),
+      el(
+        "p",
+        t("Table shows the first ", "下表最多显示前 ") +
+          Math.min(30, d.rows.length) +
+          t(" rows and the pool.", " 行和合计。"),
+        "hint",
+      ),
+    );
+    columns(d, "breakdown", 30, true);
+    paper(d);
+  }
+  function sample(extra) {
+    $("gm").value = "4500";
+    $("gl").value = "385";
+    $("csv").value = extra ? A.sample.replace("60,620", "60,639") : A.sample;
+    kind = extra
+      ? t("Illustration + 19", "样例补记 19 分钟")
+      : t("Illustration", "虚构样例");
+    refresh();
+  }
+  $("load").onclick = () => sample(false);
+  $("add").onclick = () => sample(true);
+  $("wipe").onclick = () => {
+    $("csv").value = "";
+    $("file").value = "";
+    kind = "";
+    $("gm").value = "4500";
+    $("gl").value = "385";
+    refresh();
+  };
+  $("blank").onclick = () => download("two-shifts.csv", A.sample);
+  for (const k of ["csv", "gm", "gl"])
+    $(k).oninput = () => {
+      kind = t("Edited input", "编辑后的输入");
+      refresh();
+    };
+  $("file").onchange = async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const current = ++ticket;
+    $("file").value = "";
+    $("csv").value = "";
+    set("origin", "");
+    fail(t("Reading a local file", "读取本地文件中"));
+    try {
+      if (file.size > 256000) throw new RangeError("size");
+      const raw = new TextDecoder("utf-8", { fatal: true }).decode(
+        await file.arrayBuffer(),
+      );
+      if (current !== ticket) return;
+      if (/\r(?!\n)/.test(raw) || raw.charCodeAt(0) === 0xfeff)
+        throw new Error();
+      $("csv").value = raw;
+      kind = t("Local CSV", "本机 CSV");
+      refresh();
+    } catch (e) {
+      if (current === ticket) fail(problem(e.message));
+    }
+  };
+  $("print").onclick = () => {
+    if (saved) window.print();
+  };
+  $("download").onclick = () => {
+    if (saved) download("two-rates.csv", A.csv(saved));
+  };
+  sample(false);
+  for (const a of document.links)
+    if (
+      a.protocol === "https:" &&
+      a.href.startsWith("https://www.uspsoig.gov/")
+    ) {
+      a.rel = "noopener noreferrer";
+      a.target = "_blank";
+    }
+  function route() {
+    let hash = location.hash.slice(1);
+    const visit = /^visit-([1-9][0-9]?)-(labor|machine)-([01])$/.exec(hash);
+    const site = /^site-([01])-([0-9]{1,2})-(95|100|105)-(95|100|105)$/.exec(
+      hash,
+    );
+    if (visit && Number(visit[1]) <= 34 - Number(visit[3])) {
+      state.goal = visit[2];
+      $("omit").checked = visit[3] === "1";
+      $("size").max = String(34 - Number(visit[3]));
+      $("size").value = visit[1];
+      compare();
+      hash = "visit";
+    } else if (site && TABLES[Number(site[1])][Number(site[2])]) {
+      state.period = Number(site[1]);
+      state.site = TABLES[state.period][Number(site[2])].site;
+      state.machine = Number(site[3]);
+      state.labor = Number(site[4]);
+      plot();
+      hash = "map";
+    }
+    if (!["quiz", "map", "visit", "check", "notes"].includes(hash)) return;
+    $("lang").setAttribute(
+      "href",
+      $("lang").getAttribute("href").split("#")[0] + location.hash,
+    );
+    $(hash).scrollIntoView();
+  }
+  window.addEventListener("hashchange", route);
+  route();
+})();
+</script></body></html>

@@ -118,6 +118,7 @@ def view(zh, study):
 <div class="duo">
 <a href="#study"><strong>{t("Try 18,782 arrivals", "看 18,782 次到件")}</strong><span>{t("Which time works next month?", "下个月还选得准吗？")} ↘</span></a>
 <a href="#check"><strong>{t("Use your own counts", "换成自己的班表")}</strong><span>{t("Two columns, no upload", "两列数字，留在本机")} ↘</span></a>
+<a style="grid-column:1/-1" href="{t("sites/index.html","../sites/zh/index.html")}"><strong>{t("Which of 34 sorting sites met both goals?", "34 个分拣站，几个同时达标？")}</strong><span>{t("Check machine speed and labor productivity against a public audit", "用公开审计核对机速与工效")} →</span></a>
 </div>
 
 <section id="study" class="section">

@@ -1,0 +1,71 @@
+period,site,per_machine_hour,per_labor_hour,pdf_page
+FY19,"Akron, OH P&DC",4616,187,15
+FY19,"Atlanta, GA P&DC",3885,260,15
+FY19,"Baltimore, MD P&DC",3662,294,15
+FY19,"Charleston, SC P&DC",4022,222,15
+FY19,"Cincinnati, OH NDC",3689,298,15
+FY19,"Columbus, OH P&DC",3903,259,15
+FY19,"Dallas, TX P&DC",3686,347,15
+FY19,"Denver, CO P&DC",4149,174,15
+FY19,"Eugene, OR P&DC",4401,265,15
+FY19,"Indianapolis, IN Annex",3553,253,15
+FY19,"Industry, CA P&DC",4606,280,15
+FY19,"Lancaster, PA P&DC",4395,264,15
+FY19,"Las Vegas, NV Annex",4307,634,15
+FY19,"Los Angeles, CA ISC",3628,391,15
+FY19,"Los Angeles, CA P&DC",3994,198,15
+FY19,"Merrifield, VA P&DC",3911,219,16
+FY19,"Mid-Carolina, NC P&DC",3925,289,16
+FY19,"North Houston, TX P&DC",4590,294,16
+FY19,"North Peninsula, CA DDC",4803,338,16
+FY19,North Texas P&DC,4111,355,16
+FY19,"Oakland, CA P&DC",4359,299,16
+FY19,"Queens, NY P&DC",4044,180,16
+FY19,"Raleigh, NC P&DC",3905,230,16
+FY19,"Richmond, VA P&DC",3623,275,16
+FY19,"Rochester, NY P&DC",4218,213,16
+FY19,"Royal Palm, FL P&DC",4838,264,16
+FY19,"Sacramento, CA P&DC",4046,374,16
+FY19,"Saint Paul, MN P&DC",4373,452,16
+FY19,"San Bernardino, CA P&DC",3643,300,16
+FY19,"San Jose, CA P&DC",4801,377,16
+FY19,"Santa Clarita, CA P&DC",4430,308,16
+FY19,"Seminole, FL P&DC",4710,350,16
+FY19,"Stamford, CT P&DC",4629,320,16
+FY19,"West Valley, AZ P&DC",4395,243,16
+FY20-H1,"Akron, OH P&DC",4937,157,17
+FY20-H1,"Atlanta, GA P&DC",4289,285,17
+FY20-H1,"Baltimore, MD P&DC",3639,308,17
+FY20-H1,"Buffalo, NY P&DC",4449,214,17
+FY20-H1,"Charleston, SC P&DC",3963,263,17
+FY20-H1,"Cincinnati, OH NDC",3078,273,17
+FY20-H1,"Columbus, OH P&DC",3925,268,17
+FY20-H1,"Dallas, TX P&DC",3788,324,17
+FY20-H1,"Denver, CO P&DC",4273,210,17
+FY20-H1,"Eugene, OR P&DC",4198,283,17
+FY20-H1,"Indianapolis, IN Annex",3560,341,17
+FY20-H1,"Industry, CA P&DC",4816,282,17
+FY20-H1,"Lancaster, PA P&DC",4204,304,17
+FY20-H1,"Las Vegas, NV Annex",4650,552,17
+FY20-H1,"Los Angeles, CA ISC",3396,252,17
+FY20-H1,"Los Angeles, CA P&DC",4186,214,17
+FY20-H1,"Merrifield, VA P&DC",4084,252,18
+FY20-H1,Mid Florida P&DC,5534,327,18
+FY20-H1,"Mid-Carolina, NC P&DC",3989,254,18
+FY20-H1,"North Houston, TX P&DC",4318,255,18
+FY20-H1,"North Peninsula, CA DDC",4628,362,18
+FY20-H1,North Texas P&DC,4325,437,18
+FY20-H1,"Oakland, CA P&DC",4402,364,18
+FY20-H1,"Queens, NY P&DC",3869,204,18
+FY20-H1,"Raleigh, NC P&DC",3753,224,18
+FY20-H1,"Richmond, VA P&DC",4108,262,18
+FY20-H1,"Rochester, NY P&DC",4222,223,18
+FY20-H1,"Royal Palm, FL P&DC",4172,238,18
+FY20-H1,"Sacramento, CA P&DC",4202,363,18
+FY20-H1,"Saint Paul, MN P&DC",4335,365,18
+FY20-H1,"San Bernardino, CA P&DC",3739,283,18
+FY20-H1,"San Jose, CA P&DC",4874,356,18
+FY20-H1,"Santa Clarita, CA P&DC",5022,217,18
+FY20-H1,"Seminole, FL P&DC",4651,377,18
+FY20-H1,"Stamford, CT P&DC",4725,316,18
+FY20-H1,"West Valley, AZ P&DC",4101,231,19

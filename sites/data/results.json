@@ -1,0 +1,1753 @@
+{
+  "scale": "packages per machine hour or employee workhour, each site carries one vote",
+  "targets": {
+    "machine": 4500,
+    "labor": 385
+  },
+  "tables": {
+    "FY19": {
+      "base": {
+        "both": 0,
+        "only_machine": 8,
+        "only_labor": 3,
+        "neither": 23,
+        "zero_overlap_reference": 0.43449198
+      },
+      "sensitivity": {
+        "95_95": {
+          "both": 3,
+          "only_machine": 12,
+          "only_labor": 2,
+          "neither": 17,
+          "zero_overlap_reference": 0.04178886
+        },
+        "95_100": {
+          "both": 2,
+          "only_machine": 13,
+          "only_labor": 1,
+          "neither": 18,
+          "zero_overlap_reference": 0.16193182
+        },
+        "95_105": {
+          "both": 2,
+          "only_machine": 13,
+          "only_labor": 0,
+          "neither": 19,
+          "zero_overlap_reference": 0.30481283
+        },
+        "100_95": {
+          "both": 1,
+          "only_machine": 7,
+          "only_labor": 4,
+          "neither": 22,
+          "zero_overlap_reference": 0.23640101
+        },
+        "100_100": {
+          "both": 0,
+          "only_machine": 8,
+          "only_labor": 3,
+          "neither": 23,
+          "zero_overlap_reference": 0.43449198
+        },
+        "100_105": {
+          "both": 0,
+          "only_machine": 8,
+          "only_labor": 2,
+          "neither": 24,
+          "zero_overlap_reference": 0.57932264
+        },
+        "105_95": {
+          "both": 1,
+          "only_machine": 2,
+          "only_labor": 4,
+          "neither": 27,
+          "zero_overlap_reference": 0.61062834
+        },
+        "105_100": {
+          "both": 0,
+          "only_machine": 3,
+          "only_labor": 3,
+          "neither": 28,
+          "zero_overlap_reference": 0.75116979
+        },
+        "105_105": {
+          "both": 0,
+          "only_machine": 3,
+          "only_labor": 2,
+          "neither": 29,
+          "zero_overlap_reference": 0.82887701
+        }
+      },
+      "above_target": {
+        "Akron, OH P&DC": [
+          116,
+          -198
+        ],
+        "Atlanta, GA P&DC": [
+          -615,
+          -125
+        ],
+        "Baltimore, MD P&DC": [
+          -838,
+          -91
+        ],
+        "Charleston, SC P&DC": [
+          -478,
+          -163
+        ],
+        "Cincinnati, OH NDC": [
+          -811,
+          -87
+        ],
+        "Columbus, OH P&DC": [
+          -597,
+          -126
+        ],
+        "Dallas, TX P&DC": [
+          -814,
+          -38
+        ],
+        "Denver, CO P&DC": [
+          -351,
+          -211
+        ],
+        "Eugene, OR P&DC": [
+          -99,
+          -120
+        ],
+        "Indianapolis, IN Annex": [
+          -947,
+          -132
+        ],
+        "Industry, CA P&DC": [
+          106,
+          -105
+        ],
+        "Lancaster, PA P&DC": [
+          -105,
+          -121
+        ],
+        "Las Vegas, NV Annex": [
+          -193,
+          249
+        ],
+        "Los Angeles, CA ISC": [
+          -872,
+          6
+        ],
+        "Los Angeles, CA P&DC": [
+          -506,
+          -187
+        ],
+        "Merrifield, VA P&DC": [
+          -589,
+          -166
+        ],
+        "Mid-Carolina, NC P&DC": [
+          -575,
+          -96
+        ],
+        "North Houston, TX P&DC": [
+          90,
+          -91
+        ],
+        "North Peninsula, CA DDC": [
+          303,
+          -47
+        ],
+        "North Texas P&DC": [
+          -389,
+          -30
+        ],
+        "Oakland, CA P&DC": [
+          -141,
+          -86
+        ],
+        "Queens, NY P&DC": [
+          -456,
+          -205
+        ],
+        "Raleigh, NC P&DC": [
+          -595,
+          -155
+        ],
+        "Richmond, VA P&DC": [
+          -877,
+          -110
+        ],
+        "Rochester, NY P&DC": [
+          -282,
+          -172
+        ],
+        "Royal Palm, FL P&DC": [
+          338,
+          -121
+        ],
+        "Sacramento, CA P&DC": [
+          -454,
+          -11
+        ],
+        "Saint Paul, MN P&DC": [
+          -127,
+          67
+        ],
+        "San Bernardino, CA P&DC": [
+          -857,
+          -85
+        ],
+        "San Jose, CA P&DC": [
+          301,
+          -8
+        ],
+        "Santa Clarita, CA P&DC": [
+          -70,
+          -77
+        ],
+        "Seminole, FL P&DC": [
+          210,
+          -35
+        ],
+        "Stamford, CT P&DC": [
+          129,
+          -65
+        ],
+        "West Valley, AZ P&DC": [
+          -105,
+          -142
+        ]
+      },
+      "within_period_spearman": 0.1403683
+    },
+    "FY20-H1": {
+      "base": {
+        "both": 1,
+        "only_machine": 8,
+        "only_labor": 1,
+        "neither": 26,
+        "zero_overlap_reference": 0.55714286
+      },
+      "sensitivity": {
+        "95_95": {
+          "both": 3,
+          "only_machine": 12,
+          "only_labor": 0,
+          "neither": 21,
+          "zero_overlap_reference": 0.18627451
+        },
+        "95_100": {
+          "both": 2,
+          "only_machine": 13,
+          "only_labor": 0,
+          "neither": 21,
+          "zero_overlap_reference": 0.33333333
+        },
+        "95_105": {
+          "both": 2,
+          "only_machine": 13,
+          "only_labor": 0,
+          "neither": 21,
+          "zero_overlap_reference": 0.33333333
+        },
+        "100_95": {
+          "both": 2,
+          "only_machine": 7,
+          "only_labor": 1,
+          "neither": 26,
+          "zero_overlap_reference": 0.40966387
+        },
+        "100_100": {
+          "both": 1,
+          "only_machine": 8,
+          "only_labor": 1,
+          "neither": 26,
+          "zero_overlap_reference": 0.55714286
+        },
+        "100_105": {
+          "both": 1,
+          "only_machine": 8,
+          "only_labor": 1,
+          "neither": 26,
+          "zero_overlap_reference": 0.55714286
+        },
+        "105_95": {
+          "both": 0,
+          "only_machine": 6,
+          "only_labor": 3,
+          "neither": 27,
+          "zero_overlap_reference": 0.56862745
+        },
+        "105_100": {
+          "both": 0,
+          "only_machine": 6,
+          "only_labor": 2,
+          "neither": 28,
+          "zero_overlap_reference": 0.69047619
+        },
+        "105_105": {
+          "both": 0,
+          "only_machine": 6,
+          "only_labor": 2,
+          "neither": 28,
+          "zero_overlap_reference": 0.69047619
+        }
+      },
+      "above_target": {
+        "Akron, OH P&DC": [
+          437,
+          -228
+        ],
+        "Atlanta, GA P&DC": [
+          -211,
+          -100
+        ],
+        "Baltimore, MD P&DC": [
+          -861,
+          -77
+        ],
+        "Buffalo, NY P&DC": [
+          -51,
+          -171
+        ],
+        "Charleston, SC P&DC": [
+          -537,
+          -122
+        ],
+        "Cincinnati, OH NDC": [
+          -1422,
+          -112
+        ],
+        "Columbus, OH P&DC": [
+          -575,
+          -117
+        ],
+        "Dallas, TX P&DC": [
+          -712,
+          -61
+        ],
+        "Denver, CO P&DC": [
+          -227,
+          -175
+        ],
+        "Eugene, OR P&DC": [
+          -302,
+          -102
+        ],
+        "Indianapolis, IN Annex": [
+          -940,
+          -44
+        ],
+        "Industry, CA P&DC": [
+          316,
+          -103
+        ],
+        "Lancaster, PA P&DC": [
+          -296,
+          -81
+        ],
+        "Las Vegas, NV Annex": [
+          150,
+          167
+        ],
+        "Los Angeles, CA ISC": [
+          -1104,
+          -133
+        ],
+        "Los Angeles, CA P&DC": [
+          -314,
+          -171
+        ],
+        "Merrifield, VA P&DC": [
+          -416,
+          -133
+        ],
+        "Mid Florida P&DC": [
+          1034,
+          -58
+        ],
+        "Mid-Carolina, NC P&DC": [
+          -511,
+          -131
+        ],
+        "North Houston, TX P&DC": [
+          -182,
+          -130
+        ],
+        "North Peninsula, CA DDC": [
+          128,
+          -23
+        ],
+        "North Texas P&DC": [
+          -175,
+          52
+        ],
+        "Oakland, CA P&DC": [
+          -98,
+          -21
+        ],
+        "Queens, NY P&DC": [
+          -631,
+          -181
+        ],
+        "Raleigh, NC P&DC": [
+          -747,
+          -161
+        ],
+        "Richmond, VA P&DC": [
+          -392,
+          -123
+        ],
+        "Rochester, NY P&DC": [
+          -278,
+          -162
+        ],
+        "Royal Palm, FL P&DC": [
+          -328,
+          -147
+        ],
+        "Sacramento, CA P&DC": [
+          -298,
+          -22
+        ],
+        "Saint Paul, MN P&DC": [
+          -165,
+          -20
+        ],
+        "San Bernardino, CA P&DC": [
+          -761,
+          -102
+        ],
+        "San Jose, CA P&DC": [
+          374,
+          -29
+        ],
+        "Santa Clarita, CA P&DC": [
+          522,
+          -168
+        ],
+        "Seminole, FL P&DC": [
+          151,
+          -8
+        ],
+        "Stamford, CT P&DC": [
+          225,
+          -69
+        ],
+        "West Valley, AZ P&DC": [
+          -399,
+          -154
+        ]
+      },
+      "within_period_spearman": 0.2117526
+    }
+  },
+  "next_same_sites": {
+    "machine": {
+      "mean": 4188.85294,
+      "median": 4200.0,
+      "pass_count": 8,
+      "n": 34
+    },
+    "labor": {
+      "mean": 291.14706,
+      "median": 277.5,
+      "pass_count": 2,
+      "n": 34
+    }
+  },
+  "delta": {
+    "both_up": [
+      "Atlanta, GA P&DC",
+      "Columbus, OH P&DC",
+      "Denver, CO P&DC",
+      "Indianapolis, IN Annex",
+      "Industry, CA P&DC",
+      "Los Angeles, CA P&DC",
+      "Merrifield, VA P&DC",
+      "North Texas P&DC",
+      "Oakland, CA P&DC",
+      "Rochester, NY P&DC"
+    ],
+    "both_down": [
+      "Cincinnati, OH NDC",
+      "Los Angeles, CA ISC",
+      "North Houston, TX P&DC",
+      "Raleigh, NC P&DC",
+      "Royal Palm, FL P&DC",
+      "Saint Paul, MN P&DC",
+      "West Valley, AZ P&DC"
+    ],
+    "speed_up_labor_down": [
+      "Akron, OH P&DC",
+      "Dallas, TX P&DC",
+      "Las Vegas, NV Annex",
+      "Mid-Carolina, NC P&DC",
+      "Richmond, VA P&DC",
+      "Sacramento, CA P&DC",
+      "San Bernardino, CA P&DC",
+      "San Jose, CA P&DC",
+      "Santa Clarita, CA P&DC",
+      "Stamford, CT P&DC"
+    ],
+    "speed_down_labor_up": [
+      "Baltimore, MD P&DC",
+      "Charleston, SC P&DC",
+      "Eugene, OR P&DC",
+      "Lancaster, PA P&DC",
+      "North Peninsula, CA DDC",
+      "Queens, NY P&DC",
+      "Seminole, FL P&DC"
+    ]
+  },
+  "across_period_spearman": {
+    "machine_to_machine": 0.7956299,
+    "machine_to_labor": 0.0813021,
+    "labor_to_machine": 0.2515281,
+    "labor_to_labor": 0.7488919
+  },
+  "first_five": {
+    "names": {
+      "machine": [
+        "Royal Palm, FL P&DC",
+        "North Peninsula, CA DDC",
+        "San Jose, CA P&DC",
+        "Seminole, FL P&DC",
+        "Stamford, CT P&DC"
+      ],
+      "labor": [
+        "Las Vegas, NV Annex",
+        "Saint Paul, MN P&DC",
+        "Los Angeles, CA ISC",
+        "San Jose, CA P&DC",
+        "Sacramento, CA P&DC"
+      ]
+    },
+    "results": {
+      "k": 5,
+      "intersection": 1,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4610,
+            "median": 4651,
+            "pass_count": 4,
+            "n": 5
+          },
+          "labor": {
+            "mean": 329.8,
+            "median": 356,
+            "pass_count": 0,
+            "n": 5
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4291.4,
+            "median": 4335,
+            "pass_count": 2,
+            "n": 5
+          },
+          "labor": {
+            "mean": 377.6,
+            "median": 363,
+            "pass_count": 1,
+            "n": 5
+          }
+        }
+      }
+    },
+    "labor_mean_gap_after_leaving_out_each_facility": {
+      "Akron, OH P&DC": 47.8,
+      "Atlanta, GA P&DC": 47.8,
+      "Baltimore, MD P&DC": 47.8,
+      "Charleston, SC P&DC": 47.8,
+      "Cincinnati, OH NDC": 47.8,
+      "Columbus, OH P&DC": 47.8,
+      "Dallas, TX P&DC": 47.8,
+      "Denver, CO P&DC": 47.8,
+      "Eugene, OR P&DC": 47.8,
+      "Indianapolis, IN Annex": 47.8,
+      "Industry, CA P&DC": 47.8,
+      "Lancaster, PA P&DC": 47.8,
+      "Las Vegas, NV Annex": 24.8,
+      "Los Angeles, CA ISC": 84.8,
+      "Los Angeles, CA P&DC": 47.8,
+      "Merrifield, VA P&DC": 47.8,
+      "Mid-Carolina, NC P&DC": 47.8,
+      "North Houston, TX P&DC": 47.8,
+      "North Peninsula, CA DDC": 88.8,
+      "North Texas P&DC": 47.8,
+      "Oakland, CA P&DC": 47.8,
+      "Queens, NY P&DC": 47.8,
+      "Raleigh, NC P&DC": 47.8,
+      "Richmond, VA P&DC": 47.8,
+      "Rochester, NY P&DC": 47.8,
+      "Royal Palm, FL P&DC": 64.0,
+      "Sacramento, CA P&DC": 62.6,
+      "Saint Paul, MN P&DC": 62.2,
+      "San Bernardino, CA P&DC": 47.8,
+      "San Jose, CA P&DC": 103.8,
+      "Santa Clarita, CA P&DC": 47.8,
+      "Seminole, FL P&DC": 91.8,
+      "Stamford, CT P&DC": 79.6,
+      "West Valley, AZ P&DC": 47.8
+    }
+  },
+  "curve": [
+    {
+      "k": 1,
+      "intersection": 0,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4172,
+            "median": 4172,
+            "pass_count": 0,
+            "n": 1
+          },
+          "labor": {
+            "mean": 238,
+            "median": 238,
+            "pass_count": 0,
+            "n": 1
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4650,
+            "median": 4650,
+            "pass_count": 1,
+            "n": 1
+          },
+          "labor": {
+            "mean": 552,
+            "median": 552,
+            "pass_count": 1,
+            "n": 1
+          }
+        }
+      }
+    },
+    {
+      "k": 2,
+      "intersection": 0,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4400,
+            "median": 4400.0,
+            "pass_count": 1,
+            "n": 2
+          },
+          "labor": {
+            "mean": 300,
+            "median": 300.0,
+            "pass_count": 0,
+            "n": 2
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4492.5,
+            "median": 4492.5,
+            "pass_count": 1,
+            "n": 2
+          },
+          "labor": {
+            "mean": 458.5,
+            "median": 458.5,
+            "pass_count": 1,
+            "n": 2
+          }
+        }
+      }
+    },
+    {
+      "k": 3,
+      "intersection": 0,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4558,
+            "median": 4628,
+            "pass_count": 2,
+            "n": 3
+          },
+          "labor": {
+            "mean": 318.66667,
+            "median": 356,
+            "pass_count": 0,
+            "n": 3
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4127,
+            "median": 4335,
+            "pass_count": 1,
+            "n": 3
+          },
+          "labor": {
+            "mean": 389.66667,
+            "median": 365,
+            "pass_count": 1,
+            "n": 3
+          }
+        }
+      }
+    },
+    {
+      "k": 4,
+      "intersection": 1,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4581.25,
+            "median": 4639.5,
+            "pass_count": 3,
+            "n": 4
+          },
+          "labor": {
+            "mean": 333.25,
+            "median": 359.0,
+            "pass_count": 0,
+            "n": 4
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4313.75,
+            "median": 4492.5,
+            "pass_count": 2,
+            "n": 4
+          },
+          "labor": {
+            "mean": 381.25,
+            "median": 360.5,
+            "pass_count": 1,
+            "n": 4
+          }
+        }
+      }
+    },
+    {
+      "k": 5,
+      "intersection": 1,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4610,
+            "median": 4651,
+            "pass_count": 4,
+            "n": 5
+          },
+          "labor": {
+            "mean": 329.8,
+            "median": 356,
+            "pass_count": 0,
+            "n": 5
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4291.4,
+            "median": 4335,
+            "pass_count": 2,
+            "n": 5
+          },
+          "labor": {
+            "mean": 377.6,
+            "median": 363,
+            "pass_count": 1,
+            "n": 5
+          }
+        }
+      }
+    },
+    {
+      "k": 6,
+      "intersection": 1,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4664.5,
+            "median": 4688.0,
+            "pass_count": 5,
+            "n": 6
+          },
+          "labor": {
+            "mean": 301,
+            "median": 336.0,
+            "pass_count": 0,
+            "n": 6
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4297,
+            "median": 4330.0,
+            "pass_count": 2,
+            "n": 6
+          },
+          "labor": {
+            "mean": 387.5,
+            "median": 364.0,
+            "pass_count": 2,
+            "n": 6
+          }
+        }
+      }
+    },
+    {
+      "k": 7,
+      "intersection": 2,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4686.14286,
+            "median": 4725,
+            "pass_count": 6,
+            "n": 7
+          },
+          "labor": {
+            "mean": 298.28571,
+            "median": 316,
+            "pass_count": 0,
+            "n": 7
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4347.57143,
+            "median": 4335,
+            "pass_count": 3,
+            "n": 7
+          },
+          "labor": {
+            "mean": 386,
+            "median": 365,
+            "pass_count": 2,
+            "n": 7
+          }
+        }
+      }
+    },
+    {
+      "k": 8,
+      "intersection": 2,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4640.125,
+            "median": 4688.0,
+            "pass_count": 6,
+            "n": 8
+          },
+          "labor": {
+            "mean": 292.875,
+            "median": 299.0,
+            "pass_count": 0,
+            "n": 8
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4277.625,
+            "median": 4330.0,
+            "pass_count": 3,
+            "n": 8
+          },
+          "labor": {
+            "mean": 378.25,
+            "median": 364.0,
+            "pass_count": 2,
+            "n": 8
+          }
+        }
+      }
+    },
+    {
+      "k": 9,
+      "intersection": 3,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4682.55556,
+            "median": 4725,
+            "pass_count": 7,
+            "n": 9
+          },
+          "labor": {
+            "mean": 284.44444,
+            "median": 282,
+            "pass_count": 0,
+            "n": 9
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4316.55556,
+            "median": 4335,
+            "pass_count": 4,
+            "n": 9
+          },
+          "labor": {
+            "mean": 376.44444,
+            "median": 363,
+            "pass_count": 2,
+            "n": 9
+          }
+        }
+      }
+    },
+    {
+      "k": 10,
+      "intersection": 4,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4634.1,
+            "median": 4688.0,
+            "pass_count": 7,
+            "n": 10
+          },
+          "labor": {
+            "mean": 284.3,
+            "median": 282.5,
+            "pass_count": 0,
+            "n": 10
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4357.4,
+            "median": 4481.5,
+            "pass_count": 5,
+            "n": 10
+          },
+          "labor": {
+            "mean": 370.4,
+            "median": 362.5,
+            "pass_count": 2,
+            "n": 10
+          }
+        }
+      }
+    },
+    {
+      "k": 11,
+      "intersection": 5,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4595,
+            "median": 4651,
+            "pass_count": 7,
+            "n": 11
+          },
+          "labor": {
+            "mean": 286.09091,
+            "median": 283,
+            "pass_count": 0,
+            "n": 11
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4417.81818,
+            "median": 4628,
+            "pass_count": 6,
+            "n": 11
+          },
+          "labor": {
+            "mean": 356.45455,
+            "median": 362,
+            "pass_count": 2,
+            "n": 11
+          }
+        }
+      }
+    },
+    {
+      "k": 12,
+      "intersection": 5,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4553.83333,
+            "median": 4639.5,
+            "pass_count": 7,
+            "n": 12
+          },
+          "labor": {
+            "mean": 281.5,
+            "median": 282.5,
+            "pass_count": 0,
+            "n": 12
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4361.25,
+            "median": 4481.5,
+            "pass_count": 6,
+            "n": 12
+          },
+          "labor": {
+            "mean": 350.33333,
+            "median": 359.0,
+            "pass_count": 2,
+            "n": 12
+          }
+        }
+      }
+    },
+    {
+      "k": 13,
+      "intersection": 6,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4537,
+            "median": 4628,
+            "pass_count": 7,
+            "n": 13
+          },
+          "labor": {
+            "mean": 287.92308,
+            "median": 283,
+            "pass_count": 0,
+            "n": 13
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4364.38462,
+            "median": 4402,
+            "pass_count": 6,
+            "n": 13
+          },
+          "labor": {
+            "mean": 351.38462,
+            "median": 362,
+            "pass_count": 2,
+            "n": 13
+          }
+        }
+      }
+    },
+    {
+      "k": 14,
+      "intersection": 7,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4527.35714,
+            "median": 4515.0,
+            "pass_count": 7,
+            "n": 14
+          },
+          "labor": {
+            "mean": 293.35714,
+            "median": 293.5,
+            "pass_count": 0,
+            "n": 14
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4272.5,
+            "median": 4368.5,
+            "pass_count": 6,
+            "n": 14
+          },
+          "labor": {
+            "mean": 345.78571,
+            "median": 359.0,
+            "pass_count": 2,
+            "n": 14
+          }
+        }
+      }
+    },
+    {
+      "k": 15,
+      "intersection": 8,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4535.53333,
+            "median": 4628,
+            "pass_count": 8,
+            "n": 15
+          },
+          "labor": {
+            "mean": 310.6,
+            "median": 304,
+            "pass_count": 1,
+            "n": 15
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4230.26667,
+            "median": 4335,
+            "pass_count": 6,
+            "n": 15
+          },
+          "labor": {
+            "mean": 343.26667,
+            "median": 356,
+            "pass_count": 2,
+            "n": 15
+          }
+        }
+      }
+    },
+    {
+      "k": 16,
+      "intersection": 9,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4515.9375,
+            "median": 4515.0,
+            "pass_count": 8,
+            "n": 16
+          },
+          "labor": {
+            "mean": 305.125,
+            "median": 293.5,
+            "pass_count": 1,
+            "n": 16
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4235.75,
+            "median": 4330.0,
+            "pass_count": 6,
+            "n": 16
+          },
+          "labor": {
+            "mean": 337.75,
+            "median": 340.0,
+            "pass_count": 2,
+            "n": 16
+          }
+        }
+      }
+    },
+    {
+      "k": 17,
+      "intersection": 9,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4501.64706,
+            "median": 4402,
+            "pass_count": 8,
+            "n": 17
+          },
+          "labor": {
+            "mean": 299.52941,
+            "median": 283,
+            "pass_count": 1,
+            "n": 17
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4221.23529,
+            "median": 4325,
+            "pass_count": 6,
+            "n": 17
+          },
+          "labor": {
+            "mean": 332.82353,
+            "median": 324,
+            "pass_count": 2,
+            "n": 17
+          }
+        }
+      }
+    },
+    {
+      "k": 18,
+      "intersection": 11,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4491.83333,
+            "median": 4368.5,
+            "pass_count": 8,
+            "n": 18
+          },
+          "labor": {
+            "mean": 307.16667,
+            "median": 293.5,
+            "pass_count": 2,
+            "n": 18
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4254.27778,
+            "median": 4330.0,
+            "pass_count": 7,
+            "n": 18
+          },
+          "labor": {
+            "mean": 330,
+            "median": 320.0,
+            "pass_count": 2,
+            "n": 18
+          }
+        }
+      }
+    },
+    {
+      "k": 19,
+      "intersection": 12,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4476.57895,
+            "median": 4335,
+            "pass_count": 8,
+            "n": 19
+          },
+          "labor": {
+            "mean": 310.10526,
+            "median": 304,
+            "pass_count": 2,
+            "n": 19
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4246.57895,
+            "median": 4325,
+            "pass_count": 7,
+            "n": 19
+          },
+          "labor": {
+            "mean": 326.42105,
+            "median": 316,
+            "pass_count": 2,
+            "n": 19
+          }
+        }
+      }
+    },
+    {
+      "k": 20,
+      "intersection": 13,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4446.2,
+            "median": 4330.0,
+            "pass_count": 8,
+            "n": 20
+          },
+          "labor": {
+            "mean": 304.8,
+            "median": 293.5,
+            "pass_count": 2,
+            "n": 20
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4244.15,
+            "median": 4321.5,
+            "pass_count": 7,
+            "n": 20
+          },
+          "labor": {
+            "mean": 324.25,
+            "median": 312.0,
+            "pass_count": 2,
+            "n": 20
+          }
+        }
+      }
+    },
+    {
+      "k": 21,
+      "intersection": 14,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4423.19048,
+            "median": 4325,
+            "pass_count": 8,
+            "n": 21
+          },
+          "labor": {
+            "mean": 302.80952,
+            "median": 283,
+            "pass_count": 2,
+            "n": 21
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4242.2381,
+            "median": 4318,
+            "pass_count": 7,
+            "n": 21
+          },
+          "labor": {
+            "mean": 323.28571,
+            "median": 308,
+            "pass_count": 2,
+            "n": 21
+          }
+        }
+      }
+    },
+    {
+      "k": 22,
+      "intersection": 15,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4412.40909,
+            "median": 4321.5,
+            "pass_count": 8,
+            "n": 22
+          },
+          "labor": {
+            "mean": 298.77273,
+            "median": 282.5,
+            "pass_count": 2,
+            "n": 22
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4239.04545,
+            "median": 4261.0,
+            "pass_count": 7,
+            "n": 22
+          },
+          "labor": {
+            "mean": 319.40909,
+            "median": 306.0,
+            "pass_count": 2,
+            "n": 22
+          }
+        }
+      }
+    },
+    {
+      "k": 23,
+      "intersection": 16,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4394,
+            "median": 4318,
+            "pass_count": 8,
+            "n": 23
+          },
+          "labor": {
+            "mean": 296.82609,
+            "median": 282,
+            "pass_count": 2,
+            "n": 23
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4241.21739,
+            "median": 4289,
+            "pass_count": 7,
+            "n": 23
+          },
+          "labor": {
+            "mean": 317.91304,
+            "median": 304,
+            "pass_count": 2,
+            "n": 23
+          }
+        }
+      }
+    },
+    {
+      "k": 24,
+      "intersection": 16,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4381.08333,
+            "median": 4295.5,
+            "pass_count": 8,
+            "n": 24
+          },
+          "labor": {
+            "mean": 294.95833,
+            "median": 272.5,
+            "pass_count": 2,
+            "n": 24
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4228.04167,
+            "median": 4246.5,
+            "pass_count": 7,
+            "n": 24
+          },
+          "labor": {
+            "mean": 315.83333,
+            "median": 294.5,
+            "pass_count": 2,
+            "n": 24
+          }
+        }
+      }
+    },
+    {
+      "k": 25,
+      "intersection": 16,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4355.96,
+            "median": 4273,
+            "pass_count": 8,
+            "n": 25
+          },
+          "labor": {
+            "mean": 292.12,
+            "median": 263,
+            "pass_count": 2,
+            "n": 25
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4201.32,
+            "median": 4204,
+            "pass_count": 7,
+            "n": 25
+          },
+          "labor": {
+            "mean": 316.84,
+            "median": 304,
+            "pass_count": 2,
+            "n": 25
+          }
+        }
+      }
+    },
+    {
+      "k": 26,
+      "intersection": 18,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4339.38462,
+            "median": 4247.5,
+            "pass_count": 8,
+            "n": 26
+          },
+          "labor": {
+            "mean": 291.19231,
+            "median": 265.5,
+            "pass_count": 2,
+            "n": 26
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4197.46154,
+            "median": 4203.0,
+            "pass_count": 7,
+            "n": 26
+          },
+          "labor": {
+            "mean": 313.53846,
+            "median": 294.5,
+            "pass_count": 2,
+            "n": 26
+          }
+        }
+      }
+    },
+    {
+      "k": 27,
+      "intersection": 20,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4337.51852,
+            "median": 4273,
+            "pass_count": 8,
+            "n": 27
+          },
+          "labor": {
+            "mean": 290.96296,
+            "median": 268,
+            "pass_count": 2,
+            "n": 27
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4181,
+            "median": 4202,
+            "pass_count": 7,
+            "n": 27
+          },
+          "labor": {
+            "mean": 310.22222,
+            "median": 285,
+            "pass_count": 2,
+            "n": 27
+          }
+        }
+      }
+    },
+    {
+      "k": 28,
+      "intersection": 22,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4292.53571,
+            "median": 4247.5,
+            "pass_count": 8,
+            "n": 28
+          },
+          "labor": {
+            "mean": 290.32143,
+            "median": 270.5,
+            "pass_count": 2,
+            "n": 28
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4173.21429,
+            "median": 4200.0,
+            "pass_count": 7,
+            "n": 28
+          },
+          "labor": {
+            "mean": 308.53571,
+            "median": 284.0,
+            "pass_count": 2,
+            "n": 28
+          }
+        }
+      }
+    },
+    {
+      "k": 29,
+      "intersection": 24,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4275.13793,
+            "median": 4222,
+            "pass_count": 8,
+            "n": 29
+          },
+          "labor": {
+            "mean": 291.48276,
+            "median": 273,
+            "pass_count": 2,
+            "n": 29
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4170.13793,
+            "median": 4198,
+            "pass_count": 7,
+            "n": 29
+          },
+          "labor": {
+            "mean": 306.58621,
+            "median": 283,
+            "pass_count": 2,
+            "n": 29
+          }
+        }
+      }
+    },
+    {
+      "k": 30,
+      "intersection": 26,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4253.93333,
+            "median": 4213.0,
+            "pass_count": 8,
+            "n": 30
+          },
+          "labor": {
+            "mean": 292.03333,
+            "median": 277.5,
+            "pass_count": 2,
+            "n": 30
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4171.86667,
+            "median": 4200.0,
+            "pass_count": 7,
+            "n": 30
+          },
+          "labor": {
+            "mean": 303.8,
+            "median": 283.0,
+            "pass_count": 2,
+            "n": 30
+          }
+        }
+      }
+    },
+    {
+      "k": 31,
+      "intersection": 28,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4237.32258,
+            "median": 4204,
+            "pass_count": 8,
+            "n": 31
+          },
+          "labor": {
+            "mean": 291.74194,
+            "median": 282,
+            "pass_count": 2,
+            "n": 31
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4172.32258,
+            "median": 4198,
+            "pass_count": 7,
+            "n": 31
+          },
+          "labor": {
+            "mean": 300.90323,
+            "median": 283,
+            "pass_count": 2,
+            "n": 31
+          }
+        }
+      }
+    },
+    {
+      "k": 32,
+      "intersection": 30,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4211.03125,
+            "median": 4203.0,
+            "pass_count": 8,
+            "n": 32
+          },
+          "labor": {
+            "mean": 290.5,
+            "median": 277.5,
+            "pass_count": 2,
+            "n": 32
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4196.21875,
+            "median": 4200.0,
+            "pass_count": 8,
+            "n": 32
+          },
+          "labor": {
+            "mean": 296.40625,
+            "median": 282.5,
+            "pass_count": 2,
+            "n": 32
+          }
+        }
+      }
+    },
+    {
+      "k": 33,
+      "intersection": 32,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4207.90909,
+            "median": 4202,
+            "pass_count": 8,
+            "n": 33
+          },
+          "labor": {
+            "mean": 289.63636,
+            "median": 273,
+            "pass_count": 2,
+            "n": 33
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4186.30303,
+            "median": 4198,
+            "pass_count": 8,
+            "n": 33
+          },
+          "labor": {
+            "mean": 293.60606,
+            "median": 282,
+            "pass_count": 2,
+            "n": 33
+          }
+        }
+      }
+    },
+    {
+      "k": 34,
+      "intersection": 34,
+      "by": {
+        "machine": {
+          "machine": {
+            "mean": 4188.85294,
+            "median": 4200.0,
+            "pass_count": 8,
+            "n": 34
+          },
+          "labor": {
+            "mean": 291.14706,
+            "median": 277.5,
+            "pass_count": 2,
+            "n": 34
+          }
+        },
+        "labor": {
+          "machine": {
+            "mean": 4188.85294,
+            "median": 4200.0,
+            "pass_count": 8,
+            "n": 34
+          },
+          "labor": {
+            "mean": 291.14706,
+            "median": 277.5,
+            "pass_count": 2,
+            "n": 34
+          }
+        }
+      }
+    }
+  ]
+}

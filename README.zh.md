@@ -2,6 +2,8 @@
 
 [拖动机器人上岗时间](https://tryu-ai.github.io/which-shift/zh/) · [只差半小时的案例](https://tryu-ai.github.io/which-shift/zh/#day-2017-02-01-16) · [用自己的两列数字算](https://tryu-ai.github.io/which-shift/zh/#check) · [English](README.md)
 
+**时间省在哪里？** [34 个真实分拣站，几个同时达标？](https://tryu-ai.github.io/which-shift/sites/zh/) 选出五个站看下一期，再用[三列匿名计数](https://tryu-ai.github.io/which-shift/sites/zh/#check)查自己的班表。[复算与原始资料](sites/README.zh.md)。
+
 [![十点开工还要四个付费班次，换成六点就只需三个。](preview-zh.png)](https://tryu-ai.github.io/which-shift/zh/)
 
 一条虚构包装线从早六点到晚十点需要两人同时在岗。机器人顶一个工位八小时。
